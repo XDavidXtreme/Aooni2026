@@ -1,0 +1,3602 @@
+{
+  "CommonEvent": {
+    "101": {
+      "Choice001": {
+        "Option01": "Entry 1",
+        "Option02": "Entry 2",
+        "Option03": "Entry 3",
+        "Option04": "Entry 4",
+        "Option05": "Entry 5",
+        "Option06": "Close Notebook"
+      }
+    },
+    "103": {
+      "Choice001": {
+        "Option01": "List on Front",
+        "Option02": "Memo 1 on Back",
+        "Option03": "Memo 2 on Back",
+        "Option04": "Put Memo Away"
+      }
+    },
+    "050": {
+      "Choice001": {
+        "Option01": "Beginner-Friendly Mode",
+        "Option02": "Experienced-Player Mode"
+      },
+      "Choice002": {
+        "Option01": "\\C[24]Play in Invincible Mode (Recommended)",
+        "Option02": "Do Not Play in Invincible Mode"
+      }
+    },
+    "087": {
+      "Choice001": {
+        "Option01": "Memo 1",
+        "Option02": "Memo 2",
+        "Option03": "Memo 3",
+        "Option04": "Memo 4",
+        "Option05": "Close Planner"
+      }
+    }
+  },
+  "Global": {
+    "No": "No",
+    "Yes": "Yes",
+    "On": "ON",
+    "Off": "OFF",
+    "Continue": "Continue",
+    "Cancel": "Cancel"
+  },
+  "Map001": {
+    "Event001": {
+      "Pages07": [
+        "\\n<\\N[2]>What did it trip over?\\!\nThe shock seems to have left it stuck upside down..."
+      ]
+    },
+    "Event006": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the bedroom key"
+      ],
+      "Pages03": [
+        "\\n<\\N[2]>Another monster here!?",
+        "\\n<\\N[2]>It seems not every monster\nis intent on killing us.\\!\nPerhaps we can try making contact.",
+        "\\n<\\N[2]>Obtained the attic key"
+      ],
+      "Pages08": [
+        "Obtained the attic key",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Right. I can't leave this behind."
+      ]
+    },
+    "Event011": {
+      "Pages01": [
+        "\\n<\\N[2]>It seems we cannot jump aboard\nand escape...!",
+        "\\n<\\N[2]>A drone without propellers...?\\!\nHow does it work...?",
+        "\\n<\\N[2]>I see. Not a 'drone', but a 'dr-GONE'!!"
+      ]
+    },
+    "Event012": {
+      "Pages01": [
+        "\\n<\\N[2]>Is it a one-eyed reptilian robot?\\!\nSome people may be uncomfortable\nwith the way it scuttles."
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>Whoa, I almost tripped!"
+      ]
+    }
+  },
+  "Map003": {
+    "Event013": {
+      "Pages01": [
+        "An abandoned mansion on the outskirts of town.\\!\nRumor had it that the place was haunted.",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Your personal entertainment AI,\nHackadoll, can even explore haunted houses\nfor you!!"
+      ],
+      "Pages03": [
+        "        An empty house in the mountains, just 15 minutes\n        from town.\\! No one knew how long it had stood\n        there,\\! or who had once lived in the mansion.",
+        "\n                  Rumor had it that the place was haunted."
+      ],
+      "Pages04": [
+        "\\n<Man>Hey.\\.\\. What are you standing around there for?\nJust come out, will you?",
+        "\\n<Man>This is no place to test your courage, you know?",
+        "\\n<\\N[2]>You are absolutely right.\\.\\.\nBut the second time was not my choice...",
+        "\\n<Man>Huh??",
+        "   We exchanged stories with the men\n   who suddenly appeared.",
+        "\\n<Man>...Even if it was only once, I'm amazed\nyou survived this monster-infested mansion.",
+        "\\n<\\N[2]>I have also been struggling to deal with\nmonsters beyond the reach of science.\n\n",
+        "\\n<\\N[2]>Mr. Keizo,\nand Ms. Tamao, correct?",
+        "\\n<\\N[2]>If you would like help exterminating the monsters,\nI could show you around this place.",
+        "\\n<\\N[2]>During my last visit,\nI learned the layout fairly well.",
+        "\\n<Keizo>We don't need that, so go home.\\!\n...is what I'd like to say, but we'll take your help.\n\n",
+        "\\n<Keizo>If this mansion's curse drags you back here,\nwe will only end up in the same situation.",
+        "\\n<\\N[2]>Then I will serve as your guide.\\!\nJust to confirm, can you truly open the front door\nwith your powers?",
+        "\\n<Keizo>Yeah. That's how I opened it earlier.\\.\\.\nTry going inside.",
+        "\\n<Tamao>What an unhelpful auto-lock.\\.\\. Seriously.",
+        "\\n<Tamao>But Keizo... are you really going in?\\.\\.\nThis isn't like when we surveyed the place...",
+        "\\n<Keizo>You're talking about Kayako, right?\\!\nI felt a powerful presence inside too.",
+        "\\n<Keizo>I don't know why she is here,\nbut the bottom line is...",
+        "\\n<Keizo>We are already 'cursed' by Kayako!\\!\nProbably through this mansion's curse.",
+        "\\n<Keizo>Toshio (Kayako's son) and\nhis monster friend are peeking at us over there.\nThat is all the proof we need.",
+        "\\n<Tamao>Yeah...",
+        "\\n<Keizo>If Kayako considers this her home, then\nwe became targets when we entered during\nour survey. She will come to kill us.",
+        "\\n<Keizo>Fortunately, preparations are complete outside.\\!\nThe time has come to settle this.",
+        "\\n<Keizo>With all three curses, including this one, at once...\\.\\."
+      ]
+    },
+    "Event024": {
+      "Pages01": [
+        "\\n<Keizo>Ao Oni is more versatile than I expected.\nI never thought its sliced-up head would chase us...",
+        "\\n<Keizo>All right, this is far enough.\nTamao, get off.",
+        "\\n<Keizo>...True, I was so desperate to escape that I never\nthought to check my own back.\\! It swapped places\nwith Tamao while I was distracted...\\.\\.\\. Not bad.",
+        "\\n<Keizo>Where did you take Tamao...\\.\\.\\.\\.\\.\\.\\.\\.!?",
+        "\nI followed Toshio toward the mansion's second floor."
+      ]
+    }
+  },
+  "Map004": {
+    "Event006": {
+      "Pages01": [
+        "\\n<\\N[2]>It won't open"
+      ]
+    },
+    "Event015": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the green key"
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>Used the front-door key",
+        "\\n<\\N[2]>It is locked"
+      ],
+      "Pages03": [
+        "Used the front-door key",
+        "\\n<\\I[\\V[86]] \\C[24]#4>We just need to escape the grounds!!",
+        "It is locked",
+        "\\n<\\I[\\V[86]] \\C[24]#4>According to the data I checked before coming...\nthe front-door key was somewhere on an upper floor..."
+      ]
+    },
+    "Event018": {
+      "Pages01": [
+        "\\n<Takuro>It's cleaner inside than I expected.",
+        "\\n<Mika>It's kind of cold...",
+        "\\n<Takeshi>H-hey...\nLet's just go home...",
+        "\\n<Takuro>What's wrong, Takeshi?\nAre you scared?",
+        "\\n<Takeshi>!!",
+        "\\n<Takeshi>H-hey...\\!\nLet's just go home...",
+        "\\n<\\N[2]>This is ridiculous...\\!\nThere is no such thing as ghosts.\nScientifically speaking...",
+        "\\n<Takeshi>H-hey!\n\\N[2]!\\!\nBe careful!!"
+      ],
+      "Pages03": [
+        "\\n<\\N[2]>Guys...?"
+      ]
+    },
+    "Event020": {
+      "Pages05": [
+        "\\n<\\I[\\V[84]] \\C[27]#2>\"Just being alive makes you bald\"...\\.\\.\n\"Just being alive makes you bald\"...\\.\\.\n\"Just being alive makes you bald\"...\\.\\."
+      ],
+      "Pages08": [
+        "\\n<\\I[\\V[84]] \\C[27]#2>Tee-hee,\\.\\. are you going out?\\.\\. #4?",
+        "\\n<\\I[\\V[84]] \\C[27]#2>La-la-la-la~~♪",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Was the shock so great she became a cleaning lady!?"
+      ]
+    },
+    "Event028": {
+      "Pages01": [
+        "\\n<Takeshi>Damn it! I'm done with this!\nI'm going home!",
+        "\\n<Takeshi>!",
+        "\\n<Takeshi>The door won't open!",
+        "\\n<Takuro>What!?",
+        "\\n<Mika>Eek!",
+        "\\n<\\N[2]>Oh no!\nMika was killed (by the shock)!",
+        "\\n<Takuro>You monster!"
+      ],
+      "Pages02": [
+        "\\n<Mika>It's kind of cold...",
+        "\\n<Takeshi>H-hey...\nLet's just go home...",
+        "\\n<Takeshi>Damn it! I'm done with this!\nI'm going home!",
+        "\\n<\\N[2]>Oh no!\nMika was killed!"
+      ],
+      "Pages03": [
+        "\\n<\\I[\\V[83]] \\C[6]#1>So,\\.\\. coming to the world of the famous horror game\n\"Ao Oni\" sounded like a good idea, but...",
+        "\\n<\\I[\\V[83]] \\C[6]#1>It's still terrifying~...\\!\nEven my signature pose doesn't make it less scary~!",
+        "\\n<\\I[\\V[84]] \\C[27]#2>Before we guide Master through it,\nwe came to get a feel for it ourselves,\\.\\. but still...",
+        "\\n<\\I[\\V[85]] \\C[4]#3>It's kind of cold...",
+        "\\n<\\I[\\V[83]] \\C[6]#1>If only Big Sis Zero (#0) had come along,\nshe could probably toss even the ghostly Ao Oni aside!",
+        "\\n<\\I[\\V[84]] \\C[27]#2>She'd just say, \"You're not little kids!\"\nand that would be the end of it...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Big Sis Zero is in charge of directing us,\nso she probably won't just come along that easily~?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Hee-hee,\\.\\. are you scared?\\.\\. Guys♪",
+        "\\n<\\I[\\V[85]] \\C[4]#3>This is too much trouble, so I'm going home~",
+        "\\n<\\I[\\V[85]] \\C[4]#3>Huh?\\.\\. It won't open...",
+        "\\n<\\I[\\V[84]] \\C[27]#2>It is the Jailhouse, after all...",
+        "\\n<\\I[\\V[83]] \\C[6]#1>So we can't leave until we've explored the mansion...\\.\\.",
+        "\\n<\\I[\\V[84]] \\C[27]#2>Huh,\\.\\. Big Sis Zero...",
+        "\\n<\\I[\\V[84]] \\C[27]#2>That's not her!?",
+        "\\n<\\I[\\V[84]] \\C[27]#2>Nooo!\nMy hair dataaaaa!!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>N-\\.\\.#2's hair was torn off!?",
+        "\\n<\\I[\\V[85]] \\C[4]#3>So that's a real Hack-a-hair...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Ao Oni, why did only your face change back?\nI thought I made your face look like Big Sis Zero's too...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Uh-oh.\\.\\. Ao Oni's coming this way.\\!\nI set the space behind the bookcase in the library up ahead (↑)\nas a safe zone. Looks like it'll pay off already."
+      ]
+    },
+    "Event030": {
+      "Pages01": [
+        "\\n<\\I[63] \\C[5]Ao Oni>\\C[5]Imagine this!\\.\\.\nI'll eat your brain,\\.\\. even if I'm not hungry!!",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I won't taste good!!!",
+        "Imagine it!\nYour brain will be eaten by me too!",
+        "\\n<\\C[5]Monster>\\C[5]Imagine it!\nYour brain will be eaten by me too!"
+      ]
+    }
+  },
+  "Map005": {
+    "Event001": {
+      "Pages01": [
+        "\\n<\\N[2]>Something feels off about this wallpaper..."
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>There is no doorknob, so I cannot open it..."
+      ],
+      "Pages05": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Something feels off about this wallpaper...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Just kidding♪\\!\nI'd like to turn the space back there into a hidden café."
+      ]
+    },
+    "Event007": {
+      "Pages03": [
+        "\\n<\\I[\\V[86]] \\C[24] #4>This side could use a robotic cat.",
+        "\\n<\\I[\\V[86]] \\C[24] #4>Come to think of it, \"Blue Cat\" (D*ra*mon)\nalso had a round head and was two heads tall, right?\nAn interesting contrast with \"Ao Oni\", perhaps."
+      ]
+    },
+    "Event008": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the lighter"
+      ]
+    },
+    "Event009": {
+      "Pages01": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>This is the waiting room for monsters in the main story."
+      ],
+      "Pages03": [
+        "\\n<\\N[2]>Someone is already here...\\.\\.!?"
+      ]
+    },
+    "Event017": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your cleaning,\nbut please help me!",
+        "\\n<\\N[2]>Is that a new model of cleaning robot?",
+        "\\n<\\N[2]>You can do that too?\\.\\. Thank you!!"
+      ]
+    },
+    "Event018": {
+      "Pages01": [
+        "\\n<\\N[2]>Do you live in this mansion?"
+      ]
+    },
+    "Event019": {
+      "Pages01": [
+        "\\n<Kinoshita>...Mmm...",
+        "\\n<Kinoshita>Hacka...\\.\\.doll...?\\!\nThey say you make anything more efficient...?\\.\\.\nAs long as it doesn't offend public morals...",
+        "\\n<Kinoshita>Well, of course...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>My data says you're Mr. Kinoshita.\nSleeping in a place like this..."
+      ],
+      "Pages02": [
+        "\\n<Kinoshita>Your specialty is subculture, huh...",
+        "\\n<Kinoshita>What a cute AI...",
+        "\\n<Kinoshita>I wonder if Mobage has any fun games...\\!\nMaybe Hackadoll could recommend some...",
+        "\\n<Kinoshita>A girl who's good at English would be useful...",
+        "\\n<Kinoshita>Karaoke together...\\.\\.\nI wonder if she'd go with me...",
+        "\\n<Kinoshita>I wonder if anyone has introduced one\nto their family...",
+        "\\n<Kinoshita>I heard someone called her \"my guardian\ndeity\" and was delighted...\\.\\. Is that true?",
+        "\\n<Kinoshita>Maybe the unusual name is because\nshe was actually made by *ed *ibbon,\nor something...",
+        "\\n<Kinoshita>Huh.\\.\\. There's even a #4...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>If you don't know, I'll go make it all run smoothly for you,\\.\\.\nMr. Kinoshita??"
+      ],
+      "Pages03": [
+        "\\n<Kinoshita>Ao Oni really is scary...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Is the rumor that you're Ao Oni true too!?\nIf my research is right,\nthen stop this Ao Oni for me!?",
+        "\\n<Kinoshita>Mmm...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>You're growing gigantic, just like the rumors said!?\\.\\.\nAre you going to help me!?\\!\nOr are you going to\\.\\. wake the sleeping oni...!?"
+      ]
+    }
+  },
+  "Map006": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the handkerchief"
+      ]
+    },
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the library key"
+      ]
+    },
+    "Event010": {
+      "Pages01": [
+        "\\n<Takeshi>*shiver shiver shiver shiver shiver shiver*",
+        "\\n<\\N[2]>Takeshi...?",
+        "\\n<\\N[2]>Where is everyone else?",
+        "\\n<\\N[2]>………"
+      ]
+    }
+  },
+  "Map007": {
+    "Event003": {
+      "Pages02": [
+        "\\n<\\N[2]>There is a candle here...",
+        "\\n<\\N[2]>Light it"
+      ]
+    }
+  },
+  "Map008": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>Unlocked the door"
+      ]
+    },
+    "Event007": {
+      "Pages03": [
+        "\\n<\\N[2]>Obtained the children's-room key"
+      ]
+    }
+  },
+  "Map009": {
+    "Event011": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt you,\nbut please help me!",
+        "\\n<\\N[2]> ...Are you meeting someone here?",
+        "\\n<\\N[2]>Thank you very much!!",
+        "\\n<\\N[2]>After that, the monsters never\nreturned from the bathroom...",
+        "\nComical Route Credits:\n\n",
+        "\nAsset editing and creation       ...Fuukyu\nScenario adaptation and direction...Fuukyu\nNew sound effects                ...Sound Effect Lab",
+        "If you would like to take a detour,\nname the protagonist \\C[2]ＣＯＭＩＣＡＬＧＯＤ\\C[0] and\nenjoy.",
+        "To play in South Park mode,\nname the protagonist \\C[2]ＳＯＵＴＨＰＡＲＫ\\C[0]."
+      ]
+    }
+  },
+  "Map010": {
+    "Event005": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the library key"
+      ]
+    }
+  },
+  "Map011": {
+    "Event005": {
+      "Pages01": [
+        "\\n<\\N[2]>The plate is broken...",
+        "\\n<\\N[2]>Obtained a shard of the plate"
+      ],
+      "Pages06": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>This item plays a huge role in \"Fragile: Handle with Care\".\\.\\.\nWe don't need it this time, though..."
+      ]
+    },
+    "Event006": {
+      "Pages02": [
+        "\\n<Kinoshita>I'm tired of translating into\nEnglish... Let's go home, Mom...",
+        "\\n<Kinoshita>I wonder if Mobage has any fun games...",
+        "\\n<Kinoshita>I want to be a singer... Could I make it...?",
+        "\\n<Kinoshita>I'd love to move to Osaka...",
+        "\\n<Kinoshita>Japanese is hard...",
+        "\\n<Kinoshita>Ao Oni is so scary..."
+      ]
+    },
+    "Event012": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your melting,\nbut please help me!",
+        "\\n<\\N[2]>...Does the heated floor\\.\\.\nfeel good enough to melt?",
+        "\\n<\\N[2]>Thank you, guys!!"
+      ]
+    },
+    "Event013": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your cleaning,\nbut please help me!",
+        "\\n<\\N[2]>...Isn't this kitchen rather cramped?"
+      ]
+    },
+    "Event014": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your relaxation,\nbut please help me!",
+        "\\n<\\N[2]>With a head that large,\ndoes your neck get tired...?"
+      ]
+    },
+    "Event015": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your cooking,\nbut please help me!",
+        "\\n<\\N[2]>What are you cooking?\\!\nI cannot see what you are doing..."
+      ]
+    },
+    "Event017": {
+      "Pages01": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>In a recent horror movie,\neven from a place like this,\na ghost could drag you inside.\\!\nThat rivals Ao Oni popping out of a wardrobe.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>You're really delivering on expectations...\\!\nDid I program that much of this...??",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I didn't expect Ao Oni to appear like that...\\.\\.\nI wonder why??"
+      ]
+    }
+  },
+  "Map012": {
+    "Event005": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the basement key"
+      ]
+    }
+  },
+  "Map013": {
+    "Event004": {
+      "Pages02": [
+        "\\n<\\N[2]>Takeshi!",
+        "\\n<Takeshi>Hey, stop that!\nDon't put the message window\non top of me!",
+        "\\n<\\N[2]>Oh no!\nTakeshi was killed (by the shock)!"
+      ],
+      "Pages03": [
+        "\\n<\\N[2]>Aah!",
+        "W-wait a second",
+        "\\n<Takeshi>It's me.\nTakeshi.",
+        "\\n<\\N[2]>...Takeshi?",
+        "\\n<Takeshi>Apparently, this monster wanted to talk\nto the last person alive.",
+        "\\n<Takeshi>More importantly, it says\nit wants to ask you something.",
+        "\\n<\\C[5]Monster>\\C[5]What are you people?\nWhy are you life-forms from this world?\nWho sent you?",
+        "\\n<\\C[5]Monster>\\C[5]I never caused any trouble for you,\nyet now I am all alone...",
+        "\\n<\\N[2]>…………",
+        "\\n<\\C[5]Monster>\\C[5]Are you going to ignore everything I say?",
+        "\\n<\\C[5]Monster>\\C[5]Then this is goodbye."
+      ],
+      "Pages05": [
+        "\\n<\\N[2]>Oh no!\nTakeshi was killed!"
+      ],
+      "Pages06": [
+        "It's me.\nTakeshi.",
+        "\\n<\\N[2]>...Takeshi?",
+        "Apparently, it wanted to talk\nto the last person alive.",
+        "More importantly, it says\nit wants to ask you something.",
+        "What are you people?\nWhy are you life-forms from this world?\nWho sent you?",
+        "I never caused any trouble for you,\nyet now I am all alone...",
+        "\\n<\\N[2]>......",
+        "Are you going to ignore everything I say?",
+        "Then this is goodbye."
+      ]
+    },
+    "Event009": {
+      "Pages01": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Where did the ma~p disappe~ar to?\\.\\.\nWell, I guess the Comical Route doesn't need it...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Good grief. When I'm examining something,\nI always forget that something might \"pop out\"..."
+      ]
+    },
+    "Event011": {
+      "Pages03": [
+        "It won't open",
+        "\\n<\\I[\\V[86]] \\C[24]#4>The main story's mascot boy (?)\nTakeshi's greenroom...\\!\nOr rather, the room with his standby closet."
+      ]
+    },
+    "Event012": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the children's-room key"
+      ],
+      "Pages04": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>In the main story, this belonged to the heroine...\\.\\.\nMika, I think?"
+      ]
+    },
+    "Event013": {
+      "Pages03": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>If I recall, this room has a bloodstained (?) grand piano\nsitting all alone.\nEven I don't feel like playing it..."
+      ]
+    },
+    "Event015": {
+      "Pages04": [
+        "\\n<\\I[\\V[83]] \\C[6]#1>#4, pleeeeease...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I'll buy you gyudon later!!"
+      ]
+    },
+    "Event023": {
+      "Pages02": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Oh,\\. #1!\\.\\.\\. Actually...",
+        "\\n<\\I[\\V[83]] \\C[6]#1>P-please stop!\\.\\.\nDon't put the message window on top of me!!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Waaah~!!\\.\\. I'll never be able to get married now~~!!",
+        "\\n<\\I[\\V[86]] \\C[24]#4>(Oh no.\\.\\. Come to think of it, that\nwas practically Ao Oni's trigger...)",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Well,\\.\\. uh...\\.\\. Ao Oni,\ndon't eat that hair. Give it back to\\.\\.\\. #1...",
+        "\\n<\\I[62] \\C[5]Ao Oni>\\C[5]........................",
+        "\\n<\\I[\\V[86]] \\C[24]#4>!?\\.\\. Before I came here...\\.\\.\nI know I programmed you not to attack me,\neven if you chased me!?",
+        "\\n<\\I[62] \\C[5]Ao Oni>\\C[5]Why did you make me crave nothing but hair?\\.\\.\nWhat is this form? I do not remember eating whoever it came from.\\.\\.\nWho sent you?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Huh? Well, test-of-courage season is almost here,\nso I thought I'd turn this place into a nice haunted house\nand let everyone have some fun.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Without telling the others,\nI modeled you after a scary-looking person I know.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>If you acted exactly like the source data, having our\nheads literally fly off would be a bit much... We couldn't\ninvite our Masters, and repairing ourselves is a hassle.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I thought flying hair could still pass as a joke...\\!\nBut judging by everyone's reactions, as an attraction\nit may still be a little too extreme~?\\.\\. I've been reflecting...",
+        "\\n<\\I[\\V[83]] \\C[6]#1>That wasn't Big Sis Zero, but the real Ao Oni!?\\!\nThis was all...\\.\\. your doing, #4!?",
+        "\\n<\\I[62] \\C[5]Ao Oni>\\C[5]You continue to ignore my side of this.",
+        "\\n<\\I[63] \\C[5]Ao Oni>\\C[5]Then this is goodbye.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Its hair changed to #1 and the others' colors!?"
+      ]
+    }
+  },
+  "Map014": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the annex key"
+      ]
+    },
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the blue stone"
+      ]
+    }
+  },
+  "Map015": {
+    "Event004": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the Phillips screwdriver"
+      ],
+      "Pages05": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Once you get in the bath, you'd probably come out a corpse..."
+      ]
+    },
+    "Event007": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your bath,\nbut please help me!",
+        "\\n<\\N[2]> Excuse me...",
+        "\\n<\\N[2]> ...Pardon the intrusion!"
+      ]
+    },
+    "Event008": {
+      "Pages01": [
+        "\\n<\\I[\\V[84]] \\C[27]#2>There was a little mouse...\\!\nIt was playing with my hair...\\!\nuntil the monster carried my hair away...",
+        "\\n<\\I[\\V[84]] \\C[27]#2>Tee-hee-hee-hee........\\.\\.\\.\\.\\|...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I never thought it would attack us that soon...!?\\!\nHmm, where did I make a programming mistake?"
+      ]
+    }
+  },
+  "Map017": {
+    "Event001": {
+      "Pages03": [
+        "\\n<\\N[2]>Obtained the annex key"
+      ]
+    },
+    "Event025": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the dungeon key"
+      ]
+    }
+  },
+  "Map018": {
+    "Event004": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the dungeon key"
+      ]
+    }
+  },
+  "Map019": {
+    "Event012": {
+      "Pages01": [
+        "\\n<\\N[2]>There was a note tucked inside the book",
+        "\\n<\\N[2]>The note reads:\n２９４\n７５３\n＊＊＊"
+      ]
+    }
+  },
+  "Map020": {
+    "Event005": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the bedroom key"
+      ],
+      "Pages04": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>I think this was the bedroom. Since it won't open,\nit really feels like \"The Locked Room\"."
+      ]
+    },
+    "Event007": {
+      "Pages03": [
+        "\\n<\\N[2]>Used the attic key"
+      ],
+      "Pages04": [
+        "Used the attic key",
+        "\\n<\\I[\\V[86]] \\C[24]#4>We're going in!\\.\\. Surrender peacefully!\\!\n...Just kidding♪",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Oops, silly me, I forgot the key.\nAccording to my data, it was on the first floor..."
+      ]
+    }
+  },
+  "Map021": {
+    "Event002": {
+      "Pages01": [
+        "\\n<\\N[2]>It's a monster!\nIt's going to attack me!!",
+        "\\n<Magma>It followed us all the way outside again!!",
+        "\\n<Technician>\"Predator Hiroshi\"\nisn't accepting the emergency stop code!!\\!\nLord Magma!!",
+        "\\n<Magma>Special move: \"Great Eruption!\"",
+        "\\n<\\N[2]>You saved me!",
+        "\\n<Magma>How many does that make...?\nThis is hard on my old bones.",
+        "\\n<Technician>No matter how often we adjust it, the program\nrewrites itself and runs wild.\\!\nPerhaps this project really is...",
+        "\\n<Magma>I will not let some curse keep me\nfrom seeing my granddaughter smile!!\\!\nFind the cause, whatever it takes!!",
+        "\\n<Technician>So today's test\nended without a game over.\nI'm glad you made it back.",
+        "\\n<Technician>Let's return for maintenance first.",
+        "\\n<\\N[2]>Um...\\.\\. Mr. Kinoshita...",
+        "...That was the premise of a new attraction\nbeing developed for a theme park operated by\nOnizuka Entertainment.",
+        "Intended to recreate the world of a famous\nhorror game, it was being tested using\ngeneral-purpose ventriloquist-dummy\nrobots called \"Hiroshi-kun\", but...",
+        "Whether ominous or entirely mundane,\nproblems of every kind\ncontinued to plague everyone involved...",
+        "Whether the project ever saw the light of day\nis now impossible to know...",
+        "\\n<\\N[2]>After all, trying to recreate \"the abandoned\nmansion outside town rumored to be\nhaunted\" never leads to anything good.",
+        "\\n<\\N[2]>This experience taught me that very well.",
+        "\\n<\\N[2]>That really hurt..."
+      ],
+      "Pages02": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Th-they're going to catch me!!",
+        "\\n<\\I[61] ???>Get down!!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Thanks for the hat data, Big Sis Zero! When Ao Oni turned\nmy head into a post-apocalyptic wasteland, I panicked...!",
+        "\\n<\\I[60] \\C[0]#0>I borrowed it from RPG Maker MV's character-generator assets.\nIt should tide you over until the repairs are finished.",
+        "\\n<\\I[\\V[84]] \\C[27]#2>It can't be helped... A hat is the best first aid for now...\\.\\.\nI suppose.",
+        "\\n<\\I[60] \\C[0]#0>A hair asset takes time to fit,\nbut a hat can be used right away.",
+        "\\n<\\I[60] \\C[0]#0>I brought one hair asset\njust to demonstrate that.\\.\\.\nIt floats awkwardly and doesn't fit, does it, #3?",
+        "\\n<\\I[\\V[85]] \\C[4]#3>I tried hiding the mismatched hairline with a hat!!",
+        "\\n<\\I[60] \\C[0]#0>...Well, at least its flaws are hard to spot from a distance,\nso it will do...",
+        "\\n<\\I[\\V[83]] \\C[6]#1>So that was an option, #3!\\.\\. Hats off to you!!",
+        "\\n<\\I[\\V[84]] \\C[27]#2>The only thing that should come off is unwanted hair.\\.\\. #1?",
+        "\\n<\\I[60] \\C[0]#0>...#2.\\.\\. When we return to the Hackadoll System,\nyour language processor gets tested.\\.\\.\\. Understood?",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Wait, where is #4?",
+        "\\n<\\I[\\V[85]] \\C[4]#3>A moment ago, I could have sworn #4's scream\nwent flying over the building...",
+        "\\n<\\I[60] \\C[0]#0>Honestly!\\.\\.\nShe is always, always causing trouble!"
+      ]
+    },
+    "Event010": {
+      "Pages02": [
+        "It's Ao Oni!\nIt's going to attack us!!",
+        "Are you all right, kid?",
+        "\\n<\\N[2]>Nothing good ever comes of visiting\nan abandoned mansion outside town\nthat is rumored to be haunted.",
+        "If you name the protagonist \\C[2]ＢＲＩＭＳＴＯＮＥ\\C[0]..."
+      ]
+    }
+  },
+  "Map023": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the basement key"
+      ]
+    }
+  },
+  "Map024": {
+    "Event002": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the light bulb"
+      ]
+    }
+  },
+  "Map025": {
+    "Event005": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the lighter fluid"
+      ]
+    },
+    "Event007": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "Come with me",
+          "Option02": "Please stay here"
+        }
+      },
+      "Page02": {
+        "Choice001": {
+          "Option01": "Tell her about Takuro's death",
+          "Option02": "Don't tell her"
+        }
+      },
+      "Pages01": [
+        "\\n<Mika>\\N[2]...!",
+        "\\n<\\N[2]>You are safe...\\!\nWhere is everyone else?",
+        "\\n<Mika>I don't know...\nWe got separated...",
+        "\\n<\\N[2]>I see...",
+        "\\n<Mika>You've got to be kidding! I'm not wandering\naround a mansion with a monster in it.",
+        "\\n<Mika>All right."
+      ],
+      "Pages02": [
+        "\\n<Mika>Takuro...",
+        "\\n<\\N[2]>Please take this.\nIt is the Moon Talisman.\nIt should protect you from the monster.",
+        "\\n<Mika>It's beautiful...\nThank you...",
+        "\\n<\\N[2]>I will come back once I find Takuro.",
+        "\\n<Mika>All right.\nI'll stay here until then.",
+        "\\n<\\N[2]>……",
+        "\\n<Mika>............\\!\nNo...!\\!\nI want to die too, so I can go be with Takuro...!",
+        "\\n<\\N[2]>It is a painful truth,\nbut please, will you come with me?\\!\nI found an exit.",
+        "\\n<\\N[2]>I am sure Takuro would want you\nto stay alive.",
+        "\\n<Mika>........................\\!\nYou're right.\\.\\. I cannot let Takuro's death be in vain.\\!\nI'll come with you.",
+        "\\n<\\N[2]>Mika joined the party"
+      ],
+      "Pages03": [
+        "\\n<Mika>Takuro, you're safe!",
+        "\\n<Takuro>More or less.\\!\nCome on, let's go together.",
+        "\\n<Mika>...But... are you really Takuro?\nSomething about you feels different.",
+        "\\n<Takuro>You're acting strange.\nCome on, let's go together.",
+        "\\n<Mika>............\\! Let me stay here a little longer.",
+        "\\n<Mika>...I have a bad feeling.\\!\nLet me stay here a little longer.",
+        "\\n<Takuro>Yeah, thanks to \\N[2].",
+        "\\n<Mika>I'll come with you too."
+      ]
+    }
+  },
+  "Map026": {
+    "Event001": {
+      "Pages06": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>In the main story, this wall has only a door.\\!\nIt doesn't exist in the data,\nbut a hidden entrance farther in would be interesting.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>That startled me earlier...\\.\\.\nIs this...\\.\\. one of Ao Oni's regular routes...?"
+      ]
+    },
+    "Event006": {
+      "Pages07": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>That unreliable refuge (the wardrobe),\nwhere could it beee?\\.\\.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I know it isn't in the Comical Route,\nbut if even the furniture appears and disappears,\nmaybe everything in a haunted house is haunted?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>W-wait,\\.\\. are you trying to pin me against the wall!?"
+      ]
+    },
+    "Event009": {
+      "Pages02": [
+        "\\n<Takuro>\\N[2]!\nYou're safe!",
+        "\\n<\\N[2]>Yes, somehow.",
+        "\\n<Takuro>\\N[2]...!\\!\nDid you see it too?\nThat monster...",
+        "\\n<\\N[2]>Yes.\\!\nIt is difficult to believe\nthat such a creature could exist...",
+        "\\n<Takuro>Every entrance and exit is blocked.\\!\nWe're trapped...",
+        "\\n<\\N[2]>It seems so...",
+        "\\n<Takuro>Let's split up and search.\nI'll check the first floor.",
+        "\\n<\\N[2]>Very well."
+      ]
+    },
+    "Event010": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the front-door key"
+      ],
+      "Pages02": [
+        "Obtained the front-door key",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Well, then. It's about time I gathered everyone\nand got us out of here.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>It looks like I'll also need\nto adjust Ao Oni..."
+      ]
+    },
+    "Event012": {
+      "Pages01": [
+        "\\n<\\N[2]>Guys! Are you all safe?",
+        "\\n<Takuro>More or less.",
+        "\\n<Takeshi>Hey, \\N[2].\nWhat in the world is that monster?\nYou should be able to figure it out, right?",
+        "\\n<\\N[2]>I don't know...\nIt is difficult to believe\nthat such a creature could exist...",
+        "\\n<Takeshi>Damn it!\nWe're finished!\nThat monster will eat every one of us ass-first!\nI know it!",
+        "\\n<Takuro>Calm down, Takeshi!\nThere must be a way to survive.\nRight?",
+        "\\n<\\N[2]>Oh no!\nTakuro was killed (by the shock)!",
+        "\\n<Takeshi>You monster!"
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>Guys! Are you all safe?",
+        "\\n<Takeshi>Hey, Hiroshi.\nWhat in the world is that monster?\nYou should be able to figure it out, right?",
+        "\\n<\\N[2]>I don't know...\nIt is difficult to believe\nthat such a creature could exist...",
+        "\\n<\\N[2]>Oh no!\nTakuro was killed!"
+      ],
+      "Pages03": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>H-hey, guys~\\.\\. Are you safe?",
+        "\\n<\\I[\\V[85]] \\C[4]#3>...That was Ao Oni, right? \\.\\.\\. It wore Big Sis Zero's\nclothes, though...\\! Do you know what that was, #4?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Hmm.\\.\\. According to my research, when Ao Oni eats someone,\nit seems to copy that person's traits.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>But Big Sis Zero wouldn't be caught by Ao Oni that easily...\\!\nMaybe she enlarged herself and put on an Ao Oni mask?",
+        "\\n<\\I[\\V[85]] \\C[4]#3>Big Sis Zero did? And made her face look like Ao Oni??",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Then why is she chasing and attacking us!?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>(It's too soon to reveal the trick...)",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Oh,\\.\\.\\. maybe she's showing you\nthat she's finally sick and tired of you!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Waaah~!!\\.\\. That must be it!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>She abandoned us because we're always messing up!",
+        "\\n<\\I[\\V[86]] \\C[24]#4>(Oh...)",
+        "\\n<\\I[\\V[83]] \\C[6]#1>She must have come to scrap all of us at once!\\!\nThat makes her an oni inside and out!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Waaaaaaaaah~~~~!!",
+        "\\n<\\I[\\V[86]] \\C[24]#4>A-ahahaha... Big Sis Zero gets angry, sure,\nbut she wouldn't scrap you, you know...",
+        "\\n<\\I[\\V[85]] \\C[4]#3>Right~.\\.\\. I'm sure #2 just did something\nto make Big Sis Zero angry...",
+        "\\n<\\I[\\V[83]] \\C[6]#1>#3!!",
+        "\\n<\\I[\\V[85]] \\C[4]#3>It's gone!!\\.\\. Gone!!\\.\\. My hair is gone!!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Th-\\.\\.that's too cruel!!\\!\nHair is a femboy's life too, you know?!\\!\nAnd you slurped it up like ramen!!",
+        "\\n<\\I[\\V[83]] \\C[6]#1>Waaah~~!!\\.\\.\\. Big Sis Zero, you hairless monster~~~!!",
+        "\\n<\\I[\\V[86]] \\C[24]#4>H-\\.\\.#1,\\.\\. let's just run!?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>(Ao Oni seems to be appearing sooner than I expected...??)"
+      ],
+      "Pages04": [
+        "\\n<\\N[2]>To think you were turned into a vase..."
+      ],
+      "Pages06": [
+        "\\n<\\I[\\V[85]] \\C[4]#3>If I became a monk, I'd be a Buddha-doll,\\.\\.\nor a HAA-ckadoll like T, the temple-born ghost buster...",
+        "\\n<\\I[\\V[85]] \\C[4]#3>Nanamin...\\.\\. Nanamin...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>#3, did you short-circuit??",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I'll take him with me later...\\.\\.\nHe shouldn't be attacked now that he has no hair..."
+      ],
+      "Pages08": [
+        "\\n<\\I[\\V[85]] \\C[4]#3>When I escape, I'm going to Nanamin's meet-and-greet............",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I'll look up the next meet-and-greet time for you!!"
+      ]
+    }
+  },
+  "Map027": {
+    "Event008": {
+      "Pages02": [
+        "\\n<\\N[2]>Used the hidden-door key"
+      ]
+    }
+  },
+  "Map028": {
+    "Event004": {
+      "Pages01": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Can't get anything done in the Jailhouse,\\.\\. huh..."
+      ]
+    },
+    "Event005": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the detergent"
+      ],
+      "Pages04": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Maybe the total lack of signs of daily life inside\nis just part of the Jailhouse experience...?"
+      ]
+    },
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your business,\nbut please help me!",
+        "\\n<\\N[2]>You saved me!!",
+        "\\n<\\N[2]>Your business is doing its business...\\.\\.??"
+      ]
+    }
+  },
+  "Map032": {
+    "Event004": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the picture book"
+      ]
+    }
+  },
+  "Map033": {
+    "Event001": {
+      "Pages01": [
+        "The monster transformed into a sphere and vanished\nbeyond the sky.\\! What connection did that green key\nhave to the monster?\\! That\\.\\. remains a mystery even now.",
+        "...And then...",
+        "After running desperately, we emerged in town.\\!\nThe monster was no longer following us.",
+        "By the time we all reached downtown, no one spoke a word."
+      ],
+      "Pages02": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>That day, I had entered the Jailhouse\nin the world of \"Ao Oni\".",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I wanted to transform it into a haunted house\nthat lots of people could enjoy,\nso I altered some of its data and went there\nto see it for myself.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>But waiting for me there was an \"Ao Oni\"\nthat rejected my altered data\nand attacked through sheer force of will.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>My companions who came with me\nhad their hair (their very lives) stolen as they cried out,\nand one by one their thought circuits shorted out...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I narrowly escaped thanks to Mr. Kinoshita,\nwho happened to be asleep in the tatami room.\\!\nI was surprised he'd become an Ao Oni and kept\nsleeping with his eyes open (like a fish),\\.\\. but...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>...No,\\.\\. if he hadn't been half asleep,\nI might have been the one he attacked.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>As I fled beyond the mansion grounds,\na shout like either \"Haa!\"\\.\\. or\\.\\. \"Katsu!\"\\.\\. rang from inside.\\!\nI wonder whose voice it was...?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>\nAfter that, I...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>As punishment for causing the whole incident,\nI had my hair data confiscated\nby the real Big Sis Zero.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>\nIt doesn't look like I'll get it back for a while...",
+        "\nHackadoll Route Credits\n\n",
+        "\nScenario            ...Fuukyu\nScenario supervision...Hackadoll Team (DeNA)",
+        "\nAsset creation      ...IXILL LLC\nAsset editing       ...Fuukyu\nNew sound effects   ...Sound Effect Lab",
+        "  If you name the protagonist \\C[14]ＨＡＣＫＡＤＯＭＥ\\C[0],\n  you can dismiss the bald head's censor\n  bar (blue strip). You can also choose\n  whether to enable invincibility mode."
+      ]
+    }
+  },
+  "Map036": {
+    "Event001": {
+      "Pages01": [
+        "What that monster truly was,\\!\nI do not know.",
+        "The friends who never returned from that mansion remain missing."
+      ],
+      "Pages02": [
+        "In your town,\nyou must never casually set foot inside\nthat \"mansion with a dark history\".\\!\nAnger its original inhabitants, and you will not escape unharmed.",
+        "Especially if no human beings live there..."
+      ],
+      "Pages04": [
+        "Ha-ha,\\.\\. that startled me.\\.\\. Megumi?",
+        "\\n<Megumi>............\\.\\.\\. Yeah.",
+        "\\n<Kevin>This Kevin...\\.\\.\ncan never laugh at Takeshi again...\\.\\.",
+        "\\n<Megumi>Sho, isn't it time to retire\nyour elementary-school nickname, \"Kevin\"?",
+        "\\n<Kevin (Sho)>But I like it...\\.\\.\nFor some reason, I feel attached to it.",
+        "Sometimes you outgrow even things you like.\\!\nShe was called \"Koron\" because of her round face,\nbut everyone teased her about it so much...",
+        "\\n<Megumi>Ryota!!",
+        "\\n<Ryota>Whoa,\\.\\. a ghost!♪",
+        "\\n<Kevin>People say that round face is cute.\\! I don't\nknow why Megumi is so self-conscious about it...",
+        "Afterward, the mansion that \\N[2] and the others visited\nbecame a popular, ordinary haunted spot,\nbut reportedly fell silent as a Jailhouse..."
+      ],
+      "Pages05": [
+        "\\n<Keizo>It's bedtime, even for naughty children.\\!\nRest in peace...!",
+        "The monster\nvanished inside something like a barrier,\nwhich Mr. Keizo called a ward.",
+        "About a week passed after that,\nbut the curses of all three monsters,\nSadako, Kayako, and Ao Oni, had fallen silent.",
+        "Mr. Keizo and his companions said\nthe ward only bought time, then left\nsomewhere to seek their next move.",
+        "We still cannot let our guard\ndown against the monsters' curses.",
+        "\n                     It was cleaner inside than I expected.",
+        "\\N[2], are you interested in this place too?",
+        "It may be perfect stimulation\nfor that prized brain of yours.",
+        "\\n<\\N[2]>It certainly was extremely stimulating, but...",
+        "...I see, you still aren't satisfied.\\!\nSo you came for a second playthrough?\\.\\. Good luck.",
+        "\\}Y-you'd better be\\{\\.\\. satisfied in moderation,\\.\\. \\}O-\\{\\.\\.or I\nwon't be responsible if they drag you over there.",
+        "Thanks to Mr. Keizo's seal,\nthis mansion is now nothing more than a ruin.",
+        "Mika, Takeshi, and Takuro\nare still considered missing by everyone around me.",
+        "\\n<Keizo>\\N[2], you came too.",
+        "\\n<Keizo>Good timing. Here,\\.\\. read this.",
+        "\\n<\\N[2]>So Kayako's notebook\nsuddenly found its way to you as well.",
+        "\\n<Tamao>Now it is a notebook where Kayako and Sadako\nwrite things (spiritually).",
+        "\\n<Keizo>Ao Oni could write in it\ntoo, but doesn't seem interested.",
+        "...We cannot be the only ones to stop cursing people.\\!\nIt would feel like betraying ourselves.",
+        "Breaking the ward would be easy.\n...Yet, for some reason, I cannot bring myself to break it.",
+        "Must we simply wait for this restless frustration\nto build until it explodes?",
+        "\nI do not know... where to direct my anger.",
+        "\\n<Keizo>Just as you read.\\.\\. They are\nwavering in their desire to curse.",
+        "\\n<Keizo>Those who once knew nothing but cursing\nhave learned to use the notebook to \"tweet\nat people\" instead of holding a conversation.",
+        "\\n<Keizo>That's a good sign. They're almost cute now.\\! We need\nto make our next move before they change their minds.",
+        "\\n<\\N[2]>What I read was...\\.\\.\nthis section, if I recall.",
+        "I intended to kill those three,\nbut decided to let them run free a little longer.\nThey may prove useful.",
+        "\nThey are the first people ever to reach inside our data...",
+        "\\n<Keizo>So they intend to manipulate us from the shadows.\\!\nHeh,\\.\\. bring it on.",
+        "\\n<Tamao>...The words sound like a threat, but the presence\nbehind them feels more like a \"request\".",
+        "\\n<Keizo>A \"request\", huh?",
+        "\\n<Keizo>Hey, Sadako, Kayako.\\.\\. ...Not sure about Ao Oni.",
+        "\\n<Keizo>We can treat this letter of challenge\nas a \"letter of request\", right?",
+        "\\n<Keizo>I'll charge a request fee (a fight purse)\nso steep it'll make your eyes pop out.\\!\nHeh,\\.\\. enter the ring prepared, all right?",
+        "Mr. Keizo appeared ready to inflict\nan outrageous charge (a curse) upon the monsters.",
+        "...And the atmosphere suggested that I, naturally,\nwas included among the fighting members.",
+        "Today, too, that mansion is\n\"deliberately\" keeping silent."
+      ]
+    }
+  },
+  "Map037": {
+    "Event001": {
+      "Page05": {
+        "Choice001": {
+          "Option01": "Kayako Residence Map",
+          "Option02": "Ao Oni 3.0 Map"
+        }
+      },
+      "Pages04": [
+        "\\n<Keizo>...What is this note?",
+        "\\n<Keizo>What the hell does \"fill it with the power\nto solve\" mean!?\\! ...And then it\nvanishes on its own.\\.\\. ...Damn it.",
+        "\\n<Keizo>...So, basically, it wants us to solve\nthe riddles on this note.\\! Every last one\nof them just gives me more trouble.\\! Honestly..."
+      ],
+      "Pages05": [
+        "Go to the debug map?"
+      ]
+    },
+    "Event002": {
+      "Pages04": [
+        "\\n<Keizo>Heh.\\.\\. I hope it becomes a useful card\nwhen we face Kayako.",
+        "\\n<Keizo>I'd like to help them pass on, but I also feel\nlike making them work until Kayako agrees to it.",
+        "\\n<Tamao>True.",
+        "Perhaps the souls residing in the bookcase had\ncomplicated feelings about the two of them, because\nthose feelings flowed into my heart as well..."
+      ]
+    },
+    "Event003": {
+      "Pages01": [
+        "\\>We exchanged information.",
+        "\\>At that moment, the mansion's telephone rang.\n\\>Keizo went to answer it alone."
+      ],
+      "Pages03": [
+        "\\>Tamao wakes. There is no sign of Hiroshi.\n\\>Worse, Kayako's presence is very close!\n\\>Ao Oni and Sadako emerge from the fusuma, and all three clash.",
+        "\\>Tamao rejoins Keizo.\n\\>Afterward, the (injured) Ao Oni gives chase."
+      ],
+      "Pages06": [
+        "\\n<Tamao>Keizo, the \\C[1]exit is down↓!!",
+        "\\n<Tamao>SadaKaya-Oni is \\C[1]to the right→...",
+        "\\n<Tamao>SadaKaya-Oni is \\C[1]to the left←...",
+        "\\n<Tamao>SadaKaya-Oni is \\C[1]straight down↓.",
+        "\\n<Tamao>SadaKaya-Oni is \\C[1]straight up↑.",
+        "\\n<Tamao>It's \\C[1]down↓.",
+        "\\n<Tamao>It's \\C[1]up↑.",
+        "\\n<Tamao>It's \\C[1]straight ahead\\C[0]."
+      ]
+    }
+  },
+  "Map038": {
+    "Event010": {
+      "Pages08": [
+        "\\n<\\N[2]>Obtained the red key"
+      ]
+    },
+    "Event013": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the mysterious-passage key"
+      ]
+    }
+  },
+  "Map039": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the lattice-door key"
+      ]
+    },
+    "Event005": {
+      "Pages01": [
+        "\\n<\\N[2]>There is a button beneath the painting",
+        "\\n<\\N[2]>Press the button"
+      ]
+    },
+    "Event008": {
+      "Pages06": [
+        "\\n<\\N[2]>Obtained the metal rod"
+      ]
+    }
+  },
+  "Map041": {
+    "Event006": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the flat-head screwdriver bit"
+      ]
+    }
+  },
+  "Map043": {
+    "Event005": {
+      "Pages01": [
+        "\\n<Takuro>\\N[2]!",
+        "\\n<\\N[2]>Takuro, you are safe!",
+        "\\n<Takuro>Yeah...\nBut I twisted my ankle.\nI'll stay here for a while.",
+        "\\n<Takuro>I found this a moment ago.\nTake it with you.",
+        "\\n<\\N[2]>Obtained the vinegar"
+      ],
+      "Pages02": [
+        "\\n<Takuro>I'll stay here for a while."
+      ],
+      "Pages03": [
+        "\\n<Takuro>Seriously!? \\N[2]!",
+        "\\n<\\N[2]>Takuro joined the party",
+        "\\n<Takuro>By the way, I wonder if Mika is safe.\nWhy don't we go see together?",
+        "\\n<\\N[2]>Yes..."
+      ],
+      "Pages07": [
+        "\\n<\\N[2]>In that case, please take this.\nIt is the Sun Talisman.",
+        "\\n<Takuro>You're giving it to me?\nI'll gladly take it."
+      ]
+    }
+  },
+  "Map044": {
+    "Event010": {
+      "Pages01": [
+        "\\n<\\N[2]>I need something that can reach it..."
+      ]
+    }
+  },
+  "Map045": {
+    "Event008": {
+      "Pages02": [
+        "\\n<Takeshi>Eek...\\!\nIt's you, \\N[2]...\nDon't scare me like that...\nHeh-heh............",
+        "\\n<\\N[2]>Takeshi! You are safe!",
+        "\\n<Takeshi>Yeah...\nBut it's only a matter of time.\nEventually that monster will catch me.\\!\nThere's nowhere to run...",
+        "\\n<Takeshi>I...\\!\nIf I hadn't suggested going to the haunted mansion,\nnone of this would have happened...\\!\nI...\\! It's all my fault............",
+        "\\n<\\N[2]>I will give you the Star Talisman.\nHold it and take one deep breath.",
+        "\\n<Takeshi>Th... thank you.\\!\n...Inhale...\\! Exhale...",
+        "\\n<Takeshi>...Somehow, I feel calmer...",
+        "\\n<\\N[2]>Let us stay together from now on.",
+        "\\n<Takeshi>...Yeah.",
+        "\\n<\\N[2]>Takeshi joined the party",
+        "\\n<Takeshi>Aaaaaaah———!!"
+      ]
+    }
+  },
+  "Map046": {
+    "Event007": {
+      "Pages01": [
+        "\\n<\\N[2]>It is raining..."
+      ]
+    }
+  },
+  "Map049": {
+    "Event004": {
+      "Pages01": [
+        "\\n<\\N[2]>It is too dark to see inside the hole.",
+        "\\n<\\N[2]>Climbing down would be dangerous..."
+      ]
+    }
+  },
+  "Map050": {
+    "Event006": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the study key"
+      ]
+    }
+  },
+  "Map051": {
+    "Event010": {
+      "Pages01": [
+        "\\n<\\N[2]>A safe, in a place like this...\\!\nBut the dial will not turn.\nThere is no way to open the safe like this...",
+        "\\n<Takuro>........................\\!\nSomething is written on the bottom of the safe.",
+        "\\n<\\N[2]>\"I want to gently stroke the heads\nof the sleeping children.\"",
+        "\\n<\\N[2]>This is written on the bottom of the safe: \\! \"I want\nto gently stroke the heads of the sleeping children.\""
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>The safe's lid is raised, but it will not open.\nCould something be broken...?",
+        "\\n<Takuro>Looks like even this fancy mechanism is worn out.\\!\nHere goes!",
+        "\\n<Takuro>We just need to break it some more.",
+        "\\n<\\N[2]>What if the monster notices us!?\\.\\.\nAfter that noise!!",
+        "\\n<Takuro>!!\\.\\. Sorry!\\.\\. I got carried away...\\!\nEven in this situation, I suddenly felt invincible.\\!\nI wonder why...?",
+        "\\n<Mika>Maybe it was that sun-shaped talisman.\\!\nPerhaps it chose the wrong person to protect.",
+        "\\n<Takeshi>Give me a break...",
+        "\\n<\\N[2]>Obtained an IC card with a photograph\nand a blue planner.\\!\nI also read through the planner.",
+        "\\n<\\N[2]>I returned the cash box Takuro\nthrew to its original spot.",
+        "\\n<\\N[2]>A photograph on an IC card... Could this\nbe the family who lived in this mansion...?"
+      ],
+      "Pages03": [
+        "\\n<\\N[2]>Although it did not open properly,\nit is a wirelessly unlocked cash box\nwith a dummy dial. What a rare item..."
+      ]
+    }
+  },
+  "Map053": {
+    "Event006": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the doll"
+      ]
+    },
+    "Event016": {
+      "Pages01": [
+        "\\n<Takeshi>\\N[2]... I'm scared.\nI can't bear this despair anymore.\nI want to die.",
+        "\\n<Takeshi>...Somehow, I feel calmer...\nI was thinking something foolish, like ending it all.",
+        "\\n<\\N[2]>I decided to stay with Takeshi"
+      ]
+    }
+  },
+  "Map054": {
+    "Event003": {
+      "Pages02": [
+        "\\n<\\N[2]>Used the back-door key"
+      ]
+    },
+    "Event007": {
+      "Pages01": [
+        "\\n<\\N[2]>Remove the blue stone",
+        "\\n<\\N[2]>Remove the red stone"
+      ]
+    }
+  },
+  "Map055": {
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>Words written beneath the frame:\n\"Straighten and align them; arrange\nthem top-down, tallest first.\""
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>Nothing in particular stands out..."
+      ]
+    },
+    "Event009": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the coded note"
+      ]
+    }
+  },
+  "Map056": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>There is a fireplace..."
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the red stone"
+      ]
+    }
+  },
+  "Map058": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>There is a button beneath the chair"
+      ]
+    },
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the rod"
+      ]
+    },
+    "Event015": {
+      "Pages03": [
+        "\\n<Mika>Hey, what is that small hole\nbeside the wall along the stairs?",
+        "\\n<\\N[2]>Could it simply be a recess?",
+        "\\n<Mika>It looked too deep to be a recess,\nso it caught my attention...",
+        "\\n<\\N[2]>...I see.\nYou have sharp eyes, Mika.\\!\n...But what is the hole for?",
+        "\\n<Takuro>Should we try sticking a rod into it?",
+        "\\n<Takeshi>The exit is open, right?\\!\nIt may be interesting, but more importantly,\nlet's get out of here right now.\\!\nOkay?\\.\\. \\N[2]."
+      ]
+    },
+    "Event021": {
+      "Pages02": [
+        "\\n<\\N[2]>Touching the circle that appeared on the pedestal\ndoes not seem to do anything...\\!\nCould something else be required...?"
+      ]
+    },
+    "Event028": {
+      "Pages01": [
+        "\\n<\\N[2]>Moved the candlestick"
+      ]
+    },
+    "Event030": {
+      "Pages01": [
+        "\\n<Takuro>Takeshi, I never expected you to volunteer\nto keep watch.\\!\nYou saved our lives.",
+        "\\n<Takeshi>Yeah.\\.\\. I had a strange sense of dread...\\!\nI think it was thanks to this star-shaped charm,\nand above all, to \\N[2]\nfor calming me down.",
+        "\\n<Mika>The crescent-shaped charm may have powers too.\\!\nThat monster entered the room several times\nwhile I was hiding under the bed...",
+        "\\n<Mika>But it left again\nwithout even searching very hard."
+      ]
+    },
+    "Event031": {
+      "Pages01": [
+        "\\n<\\N[2]>The statue's eyes are glowing blue.",
+        "\\n<\\N[2]>I see. Looking closely at the statue's feet,\na faint touch symbol is engraved\namong the tiny scratches.",
+        "\\n<\\N[2]>Following the hint in the blue planner,\nI made the \"family\" \"cling to\" God.",
+        "\\n<\\N[2]>When the statue's eyes glowed green,\npart of its decoration rose and came loose.",
+        "\\n<\\N[2]>This is...\\.\\. Its design closely resembles\nthe washers used in the talismans.\\!\nWhat could that mean...?",
+        "\\n<\\N[2]>Obtained the washer."
+      ]
+    }
+  },
+  "Map061": {
+    "Event003": {
+      "Pages01": [
+        "\\n<\\N[2]>Remove the rope ladder"
+      ]
+    },
+    "Event008": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the blue piece"
+      ]
+    }
+  },
+  "Map062": {
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>A painting is on display"
+      ]
+    }
+  },
+  "Map063": {
+    "Event008": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "Press It",
+          "Option02": "Don't Press It"
+        }
+      },
+      "Pages01": [
+        "\\n<\\N[2]>A close look beside the pillow revealed a switch.\nThe switch..."
+      ]
+    }
+  },
+  "Map067": {
+    "Event004": {
+      "Pages02": [
+        "\\n<Takuro>Why don't we go get Mika?"
+      ]
+    }
+  },
+  "Map068": {
+    "Event011": {
+      "Pages01": [
+        "\\n<\\N[2]>Takuro!\nYou are safe!",
+        "\\n<Takuro>Yeah.\\.\\.\nThat was close.",
+        "\\n<Takuro>Why don't we stick together from here on?",
+        "\\n<\\N[2]>Agreed.",
+        "\\n<Takuro>Mika, what's wrong?\\.\\.\n...Are you feeling ill?",
+        "\\n<Mika>......................\\!\nNo...  \\.\\.\nDon't worry about it..."
+      ]
+    }
+  },
+  "Map069": {
+    "Event006": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the disc"
+      ]
+    }
+  },
+  "Map070": {
+    "Event009": {
+      "Pages01": [
+        "\\n<Takuro>Aaaaaaaaaah!!",
+        "\\n<Mika>Takuro!!",
+        "\\n<\\N[2]>No, this way!!",
+        "\\n<Mika>Nooooooooo!!!!"
+      ]
+    }
+  },
+  "Map071": {
+    "Event009": {
+      "Pages01": [
+        "\\n<\\N[2]>It looks like we can get outside from here...\\!\nI should bring Takuro and the others right away.",
+        "\\n<\\N[2]>It looks like we can get outside from here...\\!\nI should bring Takuro right away."
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>I should bring Takuro and the others.",
+        "\\n<\\N[2]>I should bring Takuro."
+      ]
+    },
+    "Event014": {
+      "Pages03": [
+        "\\n<\\N[2]>Obtained the back-door key",
+        "\\n<Mika>Takuro...  \\.\\....\\|   ..."
+      ]
+    }
+  },
+  "Map072": {
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>That is Mika's voice!"
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>I must hurry to Mika!"
+      ],
+      "Pages07": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>You can reach the area ahead in the main story.\nWe're in the Comical Route right now, though..."
+      ]
+    },
+    "Event009": {
+      "Pages01": [
+        "\\n<\\N[2]>Could you please make an exception\nand allow me through...!?",
+        "\\n<\\N[2]>You do not need to stretch your arms out that far.\nI understand that entry is prohibited.",
+        "\\n<\\N[2]>You can create copies of people? That saved me!\\!\nMay I ask how that feature works next time...\\.\\.\\.\\^"
+      ]
+    }
+  },
+  "Map073": {
+    "Event024": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the rope ladder"
+      ]
+    }
+  },
+  "Map075": {
+    "Event001": {
+      "Pages01": [
+        "What is the protagonist's name?"
+      ]
+    }
+  },
+  "Map076": {
+    "Event006": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the die"
+      ]
+    }
+  },
+  "Map078": {
+    "Event026": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "\\C[24]Enable This Effect (Recommended)",
+          "Option02": "Disable This Effect"
+        },
+        "Choice002": {
+          "Option01": "\\C[24]    Reconsider    ",
+          "Option02": "Disable It Anyway"
+        }
+      },
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the Moon Talisman",
+        "\\>  If you or a party member possesses the Moon Talisman,\n\\>  except in special situations (such as entering a wardrobe\n\\>  while Ao Oni is in the room), your \\C[23]wardrobe evasion rate rises\\C[0].",
+        "\\>  Disabling this effect is intended for special cases,\n\\>  such as serious consecutive-escape competitions."
+      ]
+    }
+  },
+  "Map079": {
+    "Event003": {
+      "Pages04": [
+        "\\n<\\N[2]>It sounds like a nearby safe opened"
+      ]
+    }
+  },
+  "Map080": {
+    "Event007": {
+      "Pages02": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>This is a new feature in the MV version of \"Ao Oni\"... or rather,\na place where a good old feature (a puzzle from an older version)\nis being reused.",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Come to think of it, being able to dive into the data\nof \"Ao Oni\" while it's being ported to RPG Maker MV\nis pretty amazing, isn't it?",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Though I've only seen it as data so far.\nThe world of \"Ao Oni\" sure is huge~"
+      ]
+    },
+    "Event008": {
+      "Pages02": [
+        "\\n<\\N[2]>It will not close"
+      ]
+    },
+    "Event011": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the \"scrap of paper\" and \"Book of Talismans\""
+      ]
+    },
+    "Event013": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your race!\\!\nPlease hallway-slam the monster chasing me!!",
+        "\\n<\\N[2]>If you race through a hallway, you might\nslam into someone in the hall or at an intersection."
+      ]
+    },
+    "Event014": {
+      "Pages01": [
+        "\\n<\\N[2]>Sorry to interrupt your race,\nbut please help me!",
+        "\\n<\\N[2]>Are you playing the tortoise?",
+        "\\n<\\N[2]>You can pass through walls!\\!\nSo you were a ninja.\\.\\. Thank you very much!!"
+      ]
+    },
+    "Event015": {
+      "Pages01": [
+        "\\n<\\N[2]>Of course...!",
+        "\\n<\\N[2]>What do you use the eyes\non your back for...?"
+      ]
+    },
+    "Event017": {
+      "Pages01": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>In the main story, there's a safe here.\\!\nA stethoscope is useless if the whole safe has vanished..."
+      ]
+    }
+  },
+  "Map081": {
+    "Event006": {
+      "Pages01": [
+        "\\n<\\N[2]>It is too dark to see clearly..."
+      ]
+    },
+    "Event007": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the Sun Talisman",
+        "\\n<\\N[2]>Takuro, please keep this.",
+        "\\n<Takuro>I'll gladly take it.",
+        "\\n<Takuro>Sorry, but I'll pass.\nIt probably won't do much."
+      ]
+    },
+    "Event008": {
+      "Pages01": [
+        "\\n<\\N[2]>Used the mysterious-passage key",
+        "\\n<\\N[2]>It is locked"
+      ]
+    }
+  },
+  "Map082": {
+    "Event007": {
+      "Pages02": [
+        "\\n<\\N[2]>I heard a safe open behind me"
+      ]
+    }
+  },
+  "Map083": {
+    "Event002": {
+      "Pages01": [
+        "\\n<Takuro>Takeshi, you're finally back at school.\nWhat were you doing all week?",
+        "\\n<Takeshi>I was so terrified\nthat I couldn't leave my room.\\!\nI still can't forget what happened that day...",
+        "\\n<Mika>What happened that day...\nI choose to believe it was a dream.\\.\\.\nThat monster\\.\\. must have been an illusion.",
+        "\\n<Takeshi>...But\\.\\. it really was my idea\nto go to the Western-style mansion...",
+        "\\n<\\N[2]>Perhaps even our visit to the mansion\nwas a dream...\\.\\. Let us believe that...\\!\nThat is what we should believe.",
+        "\\n<Takeshi>...But I still can't let go\nof this star-shaped charm...\\!\nIt's the strongest proof that we went to the mansion.",
+        "\\n<Takuro>That must be some kind of mistake too...\\.\\.\nI threw my sun-shaped charm\ninto the river right away...\\.\\. so I could forget.",
+        "\\n<Mika>I still have my crescent-shaped charm...\nThough I've left it in my desk drawer...\\!\nOur memories must be wrong.\nAll three of us picked them up somewhere else.",
+        "\\n<\\N[2]>...Yes,\\.\\. that must be it...\nI would like to believe so.",
+        "        That was what I murmured...\\!\n        Yet I still could not discard the one photograph\n        I had brought back from the mansion that day."
+      ]
+    }
+  },
+  "Map084": {
+    "Event004": {
+      "Pages02": [
+        "\\n<\\N[2]>Obtained the Star Talisman"
+      ]
+    }
+  },
+  "Map085": {
+    "Event002": {
+      "Pages01": [
+        "It is cleaner inside than I expected.",
+        "Rumor has it that ghosts appear here.\\!\nThat is why no one in the neighborhood comes near.",
+        "What a creepy place...",
+        "What, are you afraid?\\!\nOf ghosts?"
+      ]
+    }
+  },
+  "Map086": {
+    "Event001": {
+      "Pages01": [
+        "\\n<\\I[\\V[86]] \\C[24]#4>Big Sis Zero's attack (probably)\nended up taking me down too...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>I planned to turn the Jailhouse into a haunted\nhouse everyone could enjoy, and make a tidy\nprofit for myself at the same time...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Argh~\\.\\. I never knew Ao Oni had that much free will!!",
+        "\\n<\\I[\\V[86]] \\C[24]#4>That's it! Next I'll make a movie called \"Ao Oni & Panzer\"!",
+        "\\n<\\I[\\V[86]] \\C[24]#4>Ao Oni, this time I'll teach you what entertainment really...",
+        "\\n<\\I[\\V[86]] \\C[24]#4>No waaaaaay!!!!!!",
+        "In the end, #4 was made to pay\nthe price. She was found\nin the Sea of Trees in the world\nof \"Ao Oni\" several days later...",
+        "#4 survived,\nbut whatever Ao Oni had done to her\nwas missing from her memory...",
+        "Her companions reportedly kept silent\nand never spoke of the state she was found in...",
+        "To explore the optional areas, name the protagonist\n\\C[2]ＨＡＣＫＡＧＯＤ\\C[0] (Invincibility Mode) and\nenjoy."
+      ]
+    }
+  },
+  "Map087": {
+    "Event001": {
+      "Pages01": [
+        "Are there any places in your town\nthat are usually deserted?\\!\nAn abandoned hospital or factory,",
+        "a school............",
+        "Even if you are curious, do not get too close.\\!\nThat place may...",
+        "have become a \"Jail Spot\"...\\.\\. perhaps............"
+      ]
+    }
+  },
+  "Map088": {
+    "Event002": {
+      "Pages02": [
+        "\\n<\\N[2]>It seems there is no way back..."
+      ]
+    },
+    "Event004": {
+      "Pages01": [
+        "\\n<\\N[2]>Obtained the old metal rod",
+        "\\n<\\N[2]>It was only recently that we found something similar\nbehind a painting..."
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>Return the old metal rod to this spot"
+      ]
+    }
+  },
+  "Map089": {
+    "Event001": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "Continue the Puzzle",
+          "Option02": "Return to the Altar"
+        }
+      }
+    },
+    "Event002": {
+      "Pages01": [
+        "\\n<\\N[2]>This appears to be a mechanism using the IC card.",
+        "\\n<\\N[2]>So this is what the blue planner described.\\!\nWhen God (the paper) stands beside it (vertically)...",
+        "\\n<\\N[2]>Could there be another phrase\nthat serves as a clue...?"
+      ]
+    }
+  },
+  "Map090": {
+    "Event011": {
+      "Pages01": [
+        "I returned the telephone to its original position.",
+        "\\n<Tamao>How conscientious of you.",
+        "\\n<Keizo>Heh. Tamao?\nHow about you stop making fun of him\nat every opportunity?",
+        "\\n<Keizo>...Did the call disconnect for a moment?"
+      ]
+    },
+    "Event017": {
+      "Pages01": [
+        "\nIt will not open.",
+        "\\n<\\N[2]>Ngh,\\.\\. \\C[1]I must escape the monster and try again!",
+        "\\n<\\N[2]>As expected, it still will not open..."
+      ],
+      "Pages02": [
+        "\\n<Keizo>We still have unfinished business.",
+        "\\n<Tamao>Even if we rush out,\nthat won't lift the curse."
+      ],
+      "Pages03": [
+        "\\n<Tamao>That thing isn't moving...",
+        "It seems Ao Oni is behind the door.",
+        "\\n<Keizo>Does Sadako intend to wait the full two days\nbefore attacking Ao Oni too...?",
+        "\\n<Keizo>If Kayako attacked it again, Sadako\nmight appear to keep her prey from being\nstolen...\\! This is a problem...",
+        "\\n<\\N[2]>But without you, Tamao,\nI would have run straight into Ao Oni outside.\\!\nYou saved me.",
+        "It seems Ao Oni is still behind the door."
+      ],
+      "Pages04": [
+        "\\n<Keizo>Heave-ho!"
+      ],
+      "Pages05": [
+        "\\n<Keizo>Tamao may be somewhere on or above\n\\C[1]the mansion's second floor, where Toshio fled\\C[0].\\!\nWe'll search there first.",
+        "\\n<Keizo>\\N[2], just as you guessed, Tamao may be\n\\C[1]in the bathroom with the washing machine\\C[0].\\!\nWe'll search there first.",
+        "\\n<Keizo>Tch...\\.\\. Maybe because I was caught off guard,\nmy body hesitates even to \\C[1]answer the telephone\\C[0].\\!\nLooks like my body needs a little more encouragement."
+      ],
+      "Pages06": [
+        "\\n<Tamao>It's coming\\.\\. through the door!!",
+        "\\n<Keizo>Whoa!!",
+        "We dodged what appeared to be\na square monster charging through\nthe door, and then the front door was gone.",
+        "\\n<Keizo>...Ha-ha.\\.\\. That square monster\ntried to attack us by merging with the door,\nbut opened the exit for us instead!!",
+        "We practically tumbled outside.",
+        "\nUsed the green key.",
+        "\\n<Keizo>It opened that easily...!?",
+        "\\n<Keizo>Ao Oni is still there.\\! Could it\nactually want us to go \\C[1]deep into\nthe second floor of Kayako's house\\C[0]...?",
+        "\\n<Keizo>Tch...",
+        "It seems Ao Oni is behind the door.",
+        "\\n<Keizo>This is a gamble...\\.\\. I haven't trusted\nthem until now, but I think we should\nfollow the red arrows on the floor.",
+        "\\n<\\N[2]>There were arrows?",
+        "\\n<Keizo>\\N[2], you probably cannot see them.\\! For what\nit's worth, when I saw them while fleeing Ao Oni,",
+        "\\n<Keizo>they appeared to lead \\C[1]deep into the second floor\nof Kayako's house\\C[0].",
+        "\\n<Tamao>Isn't that obviously a trap?",
+        "\\n<Keizo>I found you at the end of those arrows earlier.",
+        "\\n<Tamao>!!",
+        "\\n<Keizo>I don't know what the arrows mean,\nbut with Ao Oni camped at the exit,\neither it or Kayako will attack us before long.",
+        "\\n<Keizo>If we're going to be attacked either way, we are\nbetter off taking the initiative.\\! All the more\nso if our destination is nothing but a trap.",
+        "\\n<\\N[2]>Taking the initiative might also let us\ndisarm the trap...",
+        "\\n<Keizo>Exactly. We think alike, fellow escape survivor!",
+        "\\n<Tamao>......................",
+        "Mr. Keizo gave my shoulder a friendly pat,\nwhile Tamao looked uneasy...",
+        "\\n<Keizo>Right, after we lose Ao Oni!",
+        "\\n<Keizo>...No hesitation. Let's find \\C[1]Kayako's house,\naccessible from this mansion's second floor\\C[0].",
+        "\\n<Keizo>...Good, the entrance is usable.",
+        "\\n<Tamao>Keizo.\\.\\. ...Why don't we leave now?\\!\nI feel bad for him...\\.\\. but...",
+        "\\n<Tamao>Sadako, Kayako, and Ao Oni fought one another.\nNow that each has lost at least some power,\nthe ward might work more easily.",
+        "\\n<Keizo>That's true.\\!\n...This is a moment that demands a ruthless decision.",
+        "\\n<Tamao>Besides...\\.\\.\nI think he was taken into some other space\nor somewhere even I cannot sense.\\! So...",
+        "\\n<Keizo>No, I know where to look. One other space\nyou cannot examine from here would be...",
+        "\\n<Keizo>\\C[1]Kayako's house, accessible from this mansion's\nsecond floor.\\C[0] He is probably somewhere inside.",
+        "\\n<Keizo>Before these monsters get any more serious,\nwe'll search the entire place.\\!\nWe can give up after that.",
+        "\\n<Tamao>Quickly, right!?",
+        "\\n<Keizo>Quickly and thoroughly!!",
+        "\\n<Keizo>So even Ao Oni is getting serious now!"
+      ]
+    },
+    "Event018": {
+      "Pages01": [
+        "\\n<Keizo>—The plan is exactly as I just explained.\\!\nLet's finish preparing before the monsters arrive.",
+        "\\n<Keizo>We'll install the equipment where you suggested:\n\\C[1]inside the hidden room's tatami cell beyond ↑\\C[0].\\.\\.\nI'll bring the equipment in from outside now.",
+        "\\n<Keizo>—Damn,\\.\\. what a troublesome house!",
+        "\\n<Keizo>...They got us.\\!\nThose monsters carried the equipment off somewhere.",
+        "\\n<Tamao>They're more observant than I thought.\\.\\.",
+        "\\n<\\N[2]>Then let us use the television\nand VCR in the mansion.",
+        "\\n<Keizo>Tch...\\.\\. If the mansion's equipment was\nbroken, we'd be finished, so I went out of my\nway to prepare working secondhand units.",
+        "\\n<\\N[2]>I believe there was a complete set\n\\C[1]in the living room →, then → from here\\C[0].",
+        "\\n<Keizo>Right.\\.\\. I saw it while scouting.\\!\n...Let's go."
+      ],
+      "Pages05": [
+        "\\n<Keizo>(Tamao...\\.\\. please be safe...!)"
+      ],
+      "Pages09": [
+        "\\n<Keizo>Tch, they made it pitch-black!!",
+        "\\n<Tamao>It's coming from the \\C[20]exit↓!!",
+        "\\n<Keizo>Find the monster and the exit, then guide\nme. \\C[1](Hold the confirm button or touch\nthe edge of the area.)\\! \\C[0]You are my eyes now!!"
+      ]
+    },
+    "Event019": {
+      "Page06": {
+        "Choice001": {
+          "Option01": "Regroup (Save)",
+          "Option02": "Flee Immediately"
+        }
+      },
+      "Pages06": [
+        "\\n<Keizo>...Oh. It was you.\\! ...You came here\nbecause you couldn't reach my cell phone?\\!\n...Yeah,\\.\\. it somehow turned off. Sorry.",
+        "\\n<Keizo>(The battery should have been well charged...)",
+        "\\n<Keizo>I'm inside that mansion right now,\ncarrying out the job you requested.",
+        "\\n<Keizo>...You demolished Kayako's house!?",
+        "\\n<Man on Phone>I recalled what my son's friend told me\nwhen he brought news of my son's death...\\!\nI disposed of that property to spare you even one more burden.",
+        "\\n<Man on Phone>Complications made it take about seven days,\nbut today we finally demolished the house and cleared the lot.",
+        "\\n<Man on Phone>I hope this lets my acquaintances\nwho died from that house's curse rest in peace.",
+        "\\n<Man on Phone>My friend, who died from the cursed video,\nand my son, killed in the cursed mansion...\\.\\.\nPlease avenge Takuro for me...",
+        "\\n<Keizo>...Even if you destroy Kayako's house, she moves\ninto a property tied to someone involved with her.",
+        "\\n<Keizo>...Because I failed to explain that,\ndid I make her move in with another monster?",
+        "Something bothered me about the client\ntaking seven days to demolish Kayako's\nfairly small house.\\! And Sadako and Toshio\nturning the same color as Ao Oni...",
+        "\\n<Keizo>...I have a bad feeling.\\!\nWhat am I overlooking...?",
+        "\\n<Keizo>The monsters' presence is\ncoming from the tatami room!?",
+        "\\n<Tamao>Hiroshi...!\\.\\.\nWhen I woke up...\\.\\. he'd been replaced by...\\.\\. Kayako.\\!\nThen from the closet...\\.\\. Ao Oni,\\.\\. Sadako...",
+        "\\n<Keizo>Sadako came to reclaim you, her new prey,\nfrom Kayako.\\!\nAnd Ao Oni joined them...",
+        "\\n<Keizo>Is it already over!?",
+        "\\n<Tamao>It's sealed by an even stronger force than before!",
+        "\\n<Keizo>For now, we'll have to lose it!"
+      ]
+    },
+    "Event021": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "Investigate",
+          "Option02": "Hurry Onward"
+        }
+      },
+      "Pages01": [
+        "\\n<Keizo>Are you curious about where\nthe monsters tried to kill each other?",
+        "\\n<\\N[2]>That enormous pool of blood\nis almost entirely gone.\\!\nIs it because, as you said,\nit is not blood from this world...?",
+        "\\n<Keizo>Show too much interest, and you may be\ndragged into that other space you long for.",
+        "\\n<\\N[2]>...As Mr. Keizo and Tamao said,\ntoo much curiosity may be dangerous.",
+        "\\n<\\N[2]>That sensation just now...\\!\nWhat was it...?",
+        "\\n<\\N[2]>I was surprised that the monster called Kayako\ntore the jaw off this mansion's monster,\nbut...\n",
+        "\\n<\\N[2]>It was also remarkable that the mansion's monster\nenlarged its body to fight back.\\!\nHow could its body function that way?",
+        "\\n<\\N[2]>Could her pool of blood\nbe an entrance to another space? \\!\nMy curiosity is endless.",
+        "\\n<Keizo>What a dedicated researcher.\\!\nI think I understand how you managed to survive.",
+        "\\n<Tamao>But digging too deeply can be fatal.\\! I think Kayako\nis even less merciful than this mansion's monster.",
+        "\\n<\\N[2]>I will be careful.",
+        "\\n<Tamao>Try your best to protect that\ncaution from your curiosity."
+      ]
+    },
+    "Event025": {
+      "Pages01": [
+        "Tamao examined the telephone lying on the floor\nby touching it with her staff.",
+        "\\n<Tamao>...What is this?\\!\nI sense Ao Oni from this (the base unit)\nand Toshio from this (the handset).",
+        "\\n<Keizo>Heh. Ao Oni...\\!\nIt's a shame you can't see it, Tamao.",
+        "\\n<Tamao>Keizo, what are you laughing at...?",
+        "\\n<Keizo>Heh. For Ao Oni's enormous body, the base must\nhave been easier to hold than the handset.",
+        "\\n<Tamao>(He's still amused...)"
+      ]
+    }
+  },
+  "Map091": {
+    "Event001": {
+      "Pages01": [
+        "Inside the closet,\nthe futons had been folded and put away haphazardly.",
+        "\\n<Tamao>I sense Toshio's presence on the futons.\\!\n...It looks as if he put them away in a hurry.",
+        "\\n<Keizo>Heh. Tidying up before a brawl?\\!\n...Maybe he was well disciplined while he was alive."
+      ]
+    },
+    "Event013": {
+      "Pages04": [
+        "\\n<Keizo>...She went out of her way to psychically project\nan illusion into your blind mind and leave you dazed.",
+        "\\n<Tamao>I think...\\.\\. Sadako cursed me...\\!\nJust as if I had watched the video...",
+        "\\n<\\N[2]>(Why was the washing machine's drain\n clogged with so much hair...?)",
+        "\\n<Keizo>Since when did Sadako start\ndirectly placing curses herself,\nwhether or not someone watched the video...?",
+        "\\n<\\N[2]>Was Sadako's skin... blue?",
+        "\\n<Keizo>...\\N[2], you suspect the same thing.\\!\nYes. Her skin was the same color as Ao Oni's.\\!\nYou couldn't see Sadako at the time, could you?",
+        "\\n<\\N[2]>I am considering the possibility\nthat contact with Ao Oni somehow altered\nthe other monsters' characteristics.",
+        "\\n<Keizo>Right. That also seemed\nto power up Toshio...",
+        "\\n<Tamao>This is your fault, Keizo...\\!\n*sniff*...",
+        "\\n<Keizo>...Well. I'm glad Sadako at the time\ndidn't think to take your life too.",
+        "\\n<Tamao>That's the worst consolation...",
+        "\\n<Keizo>Supporting each other goes both ways.\\! If that was\nso awful, then the next time I mess up, support\nme with all those years of resentment behind it.",
+        "\\n<\\N[2]>...Could the monsters be cooperating?",
+        "\\n<Keizo>No. More likely, they took turns targeting prey\nwhenever it became vulnerable.\\! For monsters with no\ndesire to cooperate, that's impressive teamwork.",
+        "\\n<Keizo>Damn it...!",
+        "Those words seemed directed\nmore at Mr. Keizo himself...",
+        "\\n<Keizo>...I'm going to \"thank\" Sadako."
+      ]
+    },
+    "Event019": {
+      "Pages01": [
+        "\\n<\\N[2]>I will watch over Tamao."
+      ]
+    }
+  },
+  "Map093": {
+    "Event010": {
+      "Pages01": [
+        "From the slightly open desk drawer,\nI obtained a blue notebook."
+      ]
+    }
+  },
+  "Map094": {
+    "Event001": {
+      "Pages01": [
+        "\\n<Keizo>Stay here until a monster comes close, all right?"
+      ]
+    },
+    "Event003": {
+      "Pages03": [
+        "The door is firmly sealed.\\! In its place, a new\nelectronic lock with a touch display\nhas been installed.",
+        "\\n<Keizo>What the hell is this...??\\!\nAnd I sense two Sadakos...\nOne feels human.",
+        "\\n<Keizo>It's the same presence as the one\nwe spoke to upstairs earlier...",
+        "\\n<Keizo>Even the monster's presence\nfeels strangely subdued...",
+        "An electronic lock with a touch display\nis attached to the door.",
+        "\\n<Keizo>...I'll do this \\C[1]when \\N[2] is here\\C[0].\\!\nHe seems good at this sort of thing.",
+        "\\n<Display>\n⑤:roop→????",
+        "\\n<Display>Compassion vanishes quickly.\nKindness is always a mirage.\nIt cannot be trusted. Not even from family...",
+        "\\n<Display>Only hatred can be trusted.\\!\nI have never heard of someone who embraced hatred\nregaining compassion the next day.",
+        "\\n<Display>My \"common sense\" urged me to use this new power\nto give my hatred this form,\\!\nbut what will it accomplish...?",
+        "\\n<Tamao>It seems Ao Oni possesses strange powers\nbeyond merely cursing people.",
+        "\\n<Keizo>Maybe it can \"embody unspoken troubles\nas a mechanism.\"\\.\\. Something like that.",
+        "\\n<Display>\n④:spiral→????",
+        "\\n<Display>The people who slandered my parents did not lay down their spears\neven after the targets of their abuse had died.",
+        "\\n<Display>Leaving those spears pointed, or still piercing their victims,\nthey walked away as though nothing had happened.",
+        "\\n<Display>In the end, people believe only in malice.\\!\nI, too, have become unable to believe in anything else.",
+        "\\n<Keizo>Sadako seems even more complicated than Kayako...\\!\nHer direct enemy isn't one person, like a husband,\nbut \"society\", the public at large...",
+        "\\n<Display>\n③:ring→Y?V?S?Q?→????",
+        "\\n<Display>Why did Mother disappear with my younger brother,\ngoing so far as to pretend she had died?\\!\n\\C[7]What in the world was she thinking?",
+        "\\n<Display>Back to when I could openly love Mother and my brother...\\!\nImpossible...\\! AAAAAAAAAAARRRRGH...",
+        "\\n<Display>Her habit may rub off on me...",
+        "\\n<\\N[2]>Why reveal her private feelings somewhere\nthat we, her enemies, can see them...?",
+        "\\n<Keizo>Heh.\\.\\. Maybe, at heart, Sadako still craves attention\nand wants someone to understand her.",
+        "\\n<Tamao>Her curse is partly for that purpose too...\\!\nI wonder if she realizes it...\\.\\. herself.",
+        "\\n<Keizo>This may be her own kind of \"gamble\"...\\.\\.\nA gamble on whether to open her heart.\\.\\.",
+        "\\n<Display>\n\"Happy \\C[10]Virus\\C[0]day To You\"",
+        "\\n<Display>Unless I \\C[7]transcribe\\C[0] my \\C[7]information (my whole self)\\C[0] across\nthe world, perhaps there will be no place for me...",
+        "\\n<Display>\\C[7]Those who were chosen must shoulder\nthe resentment of those who were abandoned...",
+        "\\n<Tamao>Mixed into Sadako's presence here,\nI sense an unknowable \"something\".",
+        "\\n<Keizo>Yeah. Sadako herself harbors intense\nresentment,\\! but I smell a mastermind\nbehind what made Sadako who she is.",
+        "\\n<\\N[2]>\"Transcription\" brings DNA to mind...",
+        "\\n<Display>\n\"Happy \\C[10]Birthyear\\C[0] To You\"",
+        "\\n<Display>In this mansion, she and I began fighting over our prey.\\!\nBut the collective will behind her feels similar to mine...\nWhat could that mean?",
+        "\\n<Display>The collective will called Ao Oni\nseems not to attack unless we strike first.",
+        "\\n<Display>Yet its thoughts and actions remain difficult to read.\nIt may pose a future concern.",
+        "\\n<Tamao>...How can I put this? If Sadako and Kayako\nare the lead singers, it feels as though they have\nan astonishingly large backing chorus.",
+        "\\n<Keizo>A collective will...\\.\\. A group of spirits\nlike Sadako and Kayako's fan clubs?",
+        "\\n<Keizo>With support like that,\nno wonder they are abnormally powerful.",
+        "\\n<Display>\n\"Dub H->V\""
+      ]
+    },
+    "Event007": {
+      "Pages01": [
+        "\\n<Tamao>You're late.",
+        "\\n<Keizo>I was starting to worry you'd died\nwhile dawdling somewhere.",
+        "Installed the VCR.",
+        "\\n<\\N[2]>It seems to work properly.\nIt should be able to play\nyour so-called \"cursed video\".",
+        "\\n<Keizo>Good thing there was an outlet inside the cell.",
+        "\\n<\\N[2]>This is the tape I brought for testing,\nbut is that the family from this mansion on it...?",
+        "\\n<Keizo>Now,\\.\\. none of that matters anymore...",
+        "\\n<\\N[2]>You say we will use the power of the monster\ncalled Sadako, which inhabits that videotape,\nto defeat the monster in this mansion...",
+        "\\n<Keizo>As someone who normally rejects the supernatural,\nyou must be uneasy, but we have no choice.",
+        "\\n<Keizo>We pit one monster against another.\\!\nAlso, take that notebook you brought with the VCR\nand stand it upright over there.",
+        "\\n<\\N[2]>I do not remember bringing it,\nbut somehow it ended up under my arm...",
+        "\\n<Tamao>Kayako has completely marked you as her target.",
+        "\\n<Keizo>That notebook is effectively Kayako's body.\nThough this is my first time seeing the real thing.",
+        "\\n<Keizo>If this works,\nSadako's curse should affect Kayako too.\nThen we'll catch two rabbits at once.",
+        "\\n<Tamao>Not yet.\\.\\.\nThe mansion monster's presence is still\\.\\. faint.",
+        "\\n<Keizo>This mansion's monster is capricious.\nThat's why escaping it alive is relatively easy.\\!\n\\N[2], \\C[1]watch that normal video and wait\\C[0]."
+      ],
+      "Pages04": [
+        "\\n<Keizo>It's huge!!",
+        "\\n<Tamao>Keizo, the video!!",
+        "\\n<Keizo>I know!!",
+        "\\n<Keizo>Come on, Mr. Oni, over here!\nEnjoy this cursed screening with Kayako!",
+        "\\n<\\N[2]>(\"Oni\"...)"
+      ],
+      "Pages05": [
+        "Something seems caught; it will not move!",
+        "\\n<Keizo>Damn it, is this my cue!?",
+        "\nAt that moment, a telephone rang in the distance."
+      ],
+      "Pages06": [
+        "\\n<Keizo>Ao Oni... I can't believe it chose\nthe telephone over us.\\! Does it have\na household member's reflex to answer it...?",
+        "\\n<\\N[2]>\"Ao Oni\"...?",
+        "\\n<Keizo>That's what I'm calling the mansion's monster.\nIt was about time we gave it a name.",
+        "\\n<Keizo>A moment ago, you muttered\n\"blue oni\". That settles it.",
+        "\\n<\\N[2]>Because you referred to that monster\nas an \"oni\"...",
+        "\\n<\\N[2]>Understood. From now on, we will\ncall the mansion's monster \"Ao Oni\".",
+        "\\n<Tamao>I think Ao Oni watched the entire video,\nbut it seems to be wandering outside the mansion.\\!\nWe still cannot leave.",
+        "\\n<Keizo>I see.\\.\\. Hopefully we can watch\nthe monsters destroy one another...",
+        "\\n<Tamao>For now, I want to rest.",
+        "\\n<\\N[2]>Then, for safety, let us remain here a while longer.",
+        "\\n<Tamao>Pass.\\.\\. I want somewhere with a futon.",
+        "\\n<Keizo>Then how about the tatami room we passed?\nWe could reach the front door quickly from there.",
+        "\\n<\\N[2]>For some reason, its closet is empty,\nand there are no futons.\\!\nShall I bring one from an upstairs room?",
+        "There should be futons in \\C[1]the bedroom\non 2F, ↓ then ←\\C[0], where I woke up...",
+        "\\n<Keizo>Let's do that.\nTamao, to be safe, you're moving with us.",
+        "\\n<Keizo>We should take the cursed video and Kayako's\nnotebook, just in case. They may prove useful.",
+        "\\n<Tamao>(Two cursed objects in our hands at once...)",
+        "\\n<Keizo>If you don't hurry up, you'll die."
+      ]
+    },
+    "Event008": {
+      "Page02": {
+        "Choice001": {
+          "Option01": " Wait",
+          "Option02": " Chat with the Two of Them "
+        }
+      },
+      "Pages02": [
+        "\\n<\\N[2]>(Is waiting our only option...?)",
+        "\\n<Tamao>Keizo.\\.\\. I sense something eerie nearby.\nI think it is \\C[1]somewhere along the way we came\\C[0].",
+        "\\n<Keizo>Kayako?",
+        "\\n<Tamao>No.\\.\\.\n...But I sense a power that rivals hers.",
+        "\\n<Keizo>The master of this mansion.",
+        "\\n<\\N[2]>Then, as planned,\nI will lure the mansion's monster here.",
+        "\\n<Keizo>Hey, Sadako.\\.\\. You're up.\\.\\. Give\nit everything you've got."
+      ],
+      "Pages05": [
+        "\\n<Keizo>The television turning on by itself\nis fitting for a monster mansion.",
+        "\\n<\\N[2]>Mr. Keizo, may I borrow the cursed video?\nI will try dubbing the VCR's internal hard drive\nonto this videotape.",
+        "\\n<\\N[2]>The electronic lock's message \\>\"Dub H->V\"\\<\nprobably means\n\\>\"Dubbing HDD->VIDEO\"\\<.",
+        "\\n<Keizo>What is going to be overwritten...?",
+        "Nothing appears on the screen.\\! Yet merely\nwatching it somehow brings a sense of comfort.",
+        "\\n<Tamao>Sadako's presence is becoming unstable.\\.\\.\nShe's confused.",
+        "\\n<Keizo>What does that mean...?",
+        "\\n<Tamao>The contents of this bookcase\nfeel the same as the VCR does now!\\!\nThere's a faint warmth...",
+        "\\n<Keizo>Were you the ones who tampered\nwith the VCR's hard drive (spiritually)?\\!\nIt's good that you don't seem evil, at least.",
+        "\\n<\\N[2]>...Could they be people taking\nthe form of a bookcase?\\! Who are\nthey, and what are they saying?",
+        "\\n<Tamao>They seem to be a collection of people precious\nto those who curse others like Sadako and Kayako...",
+        "\\n<\\N[2]>……!?",
+        "\\n<Keizo>\"Precious\", but apparently their lives were taken\nand their souls \"carefully\" stored inside a box.\\!\nThat's horrific.",
+        "\\n<Tamao>They were bound and unable to move before,\nbut after merging with Ao Oni's mansion space,\nthey somehow became able to move their bodies.",
+        "\\n<Tamao>The bookcase is only...\\.\\. a temporary form.",
+        "\\n<Keizo>Maybe the spaces merged because\nthey both involved imprisonment.",
+        "\\n<Tamao>They say, \"Things have improved\nto something closer to house arrest now.\"",
+        "\\n<Keizo>Apparently, some of the vengeful\nspirits take turns visiting them,\nalmost as if coming to warm themselves.",
+        "\\n<\\N[2]>...Like a stove or fireplace.",
+        "\\n<Keizo>Sadako and Kayako\napparently visit sometimes too.",
+        "On impulse, I closed my eyes.\\! An image came\nto me of a woman who looked like Sadako, frozen\nat the center of a circle (a ring) of people.",
+        "Although the people around her kept their distance,\nthey appeared to be waiting for her warmly.",
+        "\\n<Tamao>Someone has approached Sadako.\\! ...This presence\nfaintly lingering on the keepsakes was...",
+        "\\n<Tamao>Toyama...\\.\\. Hiroshi.",
+        "\\n<Keizo>Sadako's boyfriend.\\!\n...Heh,\\.\\. what a connection.",
+        "\\n<Keizo>...I couldn't hear what they said,\nbut judging by the change in her presence,\nsome of it seems to have reached the monster's heart.",
+        "\\n<Keizo>Heh.\\.\\. It seems overwhelming compassion\nactually hits Sadako harder.",
+        "\\n<Keizo>I see...\\.\\. Deliberately healing her\ncan weaken her desire to curse.",
+        "\\n<Tamao>The dubbing is complete.\\!\nSadako's presence has definitely changed a little...\nShould we dub it one more time?",
+        "\\n<Keizo>No, let's stop.\\.\\. Any more, and the clash\nwith her deep distrust of society\ncould drive Sadako insane.",
+        "\\n<Keizo>Wounds inflicted by society\nare difficult to heal without society.",
+        "\\n<Keizo>Sadako, take a long soak in society's bath...\\.\\.\nWe'll decide your fate afterward."
+      ],
+      "Pages06": [
+        "\\n<Keizo>So the kind people whom the vengeful spirits\nkept for their own comfort\neventually became a society of their own.",
+        "\\n<Keizo>And now Sadako is being soothed by that society.\nWhat bitter irony.",
+        "\\n<Tamao>And Toyama was the one who persuaded them\nto comfort Sadako, right?",
+        "\\n<Keizo>Yeah. Once he could move freely,\nhe apparently went around pleading\nwith everyone here.\\! He's the MVP this time."
+      ]
+    },
+    "Event009": {
+      "Pages01": [
+        "\\n<Keizo>Honestly, we'd like to leave this to you,\nthe mansion-escape veteran, and slip outside.\\!\nWe also need to inspect what we set up out there.",
+        "\\n<\\N[2]>I do not mind you waiting outside,\nbut if the mansion's monster targets you two,\nthe plan could descend into chaos.",
+        "\\n<Keizo>Dangle the meat to break the bone.\\.\\.\nBut all that meat has to stay in one place, huh?",
+        "\\n<Keizo>Oh, well...\\.\\.",
+        "\\n<\\N[2]>Unfortunately,\nI cannot think of a better plan than ensuring\nthat the mansion's monster watches the video...",
+        "\\n<Keizo>Well,\\.\\. all that matters is defeating it.",
+        "\\n<Keizo>You suggested using the safest place\nin this mansion.\\.\\. I'm grateful for that alone.",
+        "\\n<Keizo>Hurry and go meet the mansion's monster.\nIt's an old acquaintance of yours, right?"
+      ]
+    },
+    "Event010": {
+      "Pages01": [
+        "\\n<Keizo>Tamao, if we have to run,\nI'll carry you on my back.\\.\\.\nDon't be too proud to accept.",
+        "\\n<Tamao>If it's an interest-free loan, I'll consider it.",
+        "\\n<Tamao>If you charge interest, charge it to him.",
+        "\\n<Tamao>If we end up having to run away,\nthat means he's failed as our guide.",
+        "\\n<\\N[2]>With your help sensing the mansion's monster\nwhen it cannot be seen,\nI may be able to help you even more.",
+        "\\n<\\N[2]>This appears to be exactly such a moment,\nwould you not agree?",
+        "\\n<Keizo>Heh. You got one over on Tamao.",
+        "\\n<Tamao>I hate you............",
+        "\\n<Keizo>\\N[2], don't take it personally.\nTamao is shy around strangers.",
+        "\\n<Keizo>Insulting unfamiliar people\nis practically her personal style (her habit).",
+        "\\n<Tamao>Keizo, talking about people like that............",
+        "\\n<Keizo>Learn from me: judge the time, place, and occasion,\nthen insult people appropriately.",
+        "\\n<Tamao>I hate you too, Keizo............!",
+        "\\n<Tamao>I hate everyone............!",
+        "\\n<Tamao>Do we need to go meet the monster?\nIt must already be searching for us.",
+        "\\n<\\N[2]>It is important to make it move at our pace.\\.\\.\nThank you for scouting."
+      ]
+    },
+    "Event013": {
+      "Pages01": [
+        "\\n<Tamao>That notebook has power like the cursed\nvideo.\\! Read it, and its curse kills you.",
+        "\\n<\\N[2]>In other words, it is a Death Note.",
+        "\\n<Keizo>Well,\\.\\. for anyone inside this Death House,\nwhere entering means being cursed to death,\nthat's old news.\\.\\.",
+        "\\n<Keizo>For now, focus only on showing\nthis Death Movie to the mansion's monster\nand winning this Death Game.",
+        "\\n<Keizo>That's enough.\\!\nDon't pay Kayako so much attention\nthat she mistakes it for romantic interest.",
+        "\\n<\\N[2]>She interests me as a being\nwith unknown conventions...",
+        "\\n<Keizo>So you are interested...",
+        "\\n<\\N[2]>Sometimes the pages are filled\nwith \"child\",\\.\\. \"Kobayashi-kun\",\\.\\. and \"want\".\\!\nThen there is the spiral drawn at the end...",
+        "\\n<Tamao>I don't think it means anything.\nShe may not understand it herself.",
+        "\\n<Keizo>...If you find a clue\nthat might restrain Kayako, tell me.",
+        "\\n<Keizo>...The more options we have, the better.",
+        "\\n<Keizo>I'd be delighted if we could take out\nthe mansion's monster and Kayako in a double play..."
+      ]
+    },
+    "Event015": {
+      "Pages01": [
+        "\\n<Keizo>I see...\\.\\.\nToyama, you intend to support Sadako from here,\nboth the benevolent one and the monster.",
+        "\\n<Keizo>So that one day,\nshe might lose the desire to curse the world...\\.\\.",
+        "\\n<Keizo>We're going with this \"Hiroshi\"\nto finish exterminating the monster.",
+        "\\n<Keizo>If you can move now, show the resolve\nof goodwill and act from within\nthe curse. We cannot solve this alone.",
+        "\\n<Keizo>One more thing, Toyama. My research says benevolent\nSadako can heal both the injuries of the living\nand the suffering caused by injuries to the dead.",
+        "\\n<Keizo>Have her treat every injured vengeful\nspirit you find. That may calm many of them.",
+        "\\n<Keizo>Keep taking the lead\nand put everyone here to work.",
+        "\\n<Keizo>Once the vengeful spirits calm down,\nyou may find a way to escape this place yourselves.\\!\n...I'm counting on you.",
+        "\\n<Keizo>We found a promising ally in an unexpected place.\\!\n...Though this will require patience.",
+        "\\n<Tamao>It's like we have our own \"mastermind\" now.\\!\n...Whether we can rely on them is another question.",
+        "\\n<\\N[2]>...How about a \"white-hat mastermind\"\\.\\. instead?\\.\\.\nThey are not committing evil, after all.",
+        "\\n<Keizo>Heh.\\.\\. You've got a point!"
+      ]
+    },
+    "Event016": {
+      "Pages01": [
+        "\\n<Keizo>Kayako's unrequited love...\\.\\. the soul of Shunsuke\nKobayashi.\\! So this is where you were.\\!",
+        "\\n<Keizo>Stop sulking.\\.\\. It's time for your release.\nMove into this mirror, now.",
+        "Apparently, the soul of a man named\nKobayashi, the target of Kayako's\nunrequited love, is in this bookcase.",
+        "\\n<Keizo>Kobayashi, Kayako has calmed down a little.\nRight now, she may not pursue you\nwith quite such desperate fury.",
+        "Kobayashi's soul appears to have\nbeen collected in Mr. Keizo's mirror.",
+        "\\n<Keizo>...\\C[1]You want us to do something about Kayako?\n\\C[0]You're too scared to come out?\\!\nHonestly,\\.\\. what a pain...",
+        "\\n<Keizo>What did Kayako see in this guy?\\.\\. Sure, he's\nan intellectual type, like \\N[2].\\! But he's\ncowering so badly I can't see a single good quality.",
+        "\\n<Tamao>Maybe, for Kayako,\nlove itself is a kind of curse.",
+        "\\n<Tamao>He makes even \\N[2] look better.\\!\n...The worst beneath the worst is still\\.\\. the worst.",
+        "\\n<Keizo>Heh.\\.\\. Those \"worst-tinted\" glasses are your curse.\\!\nTake them off\\.\\. once in a while.",
+        "\\n<Keizo>I'm sorry, but right now\nI cannot take all of you out.",
+        "\\n<Keizo>If you all leave at once, the vengeful spirits\nwho adore you may go mad.",
+        "\\n<Keizo>Instead, now that you have some freedom,\nshow the resolve of goodwill and calm\nthe vengeful spirits for us.",
+        "\\n<Keizo>As their resentment subsides,\nI think we can arrange for them to pass on."
+      ]
+    }
+  },
+  "Map095": {
+    "Event009": {
+      "Pages01": [
+        "\\n<\\N[2]>The path ahead runs through the basement\nto the bottom of a well.\\! There used to be\na rope ladder in the well, but the mansion's\nmonster chewed through it.",
+        "\\n<Tamao>Then there is no point going that way.",
+        "\\n<Keizo>If it leads to the bottom of a well,\nSadako may be waiting underground...\\.\\.\\.",
+        "\\n<Tamao>Yeah. She might casually live down there.",
+        "\\n<Keizo>If it leads to the bottom of a well,\nSadako may be waiting underground...\\.\\.\\.",
+        "\\n<Keizo>To think there is a well ahead...\\!\nI keep finding connections between these monsters.",
+        "\\n<Tamao>Keizo, I don't sense\n\\N[2] in that direction.",
+        "\\n<\\N[2]>Takeshi............\\.\\. Takuro............\\!\nIt still does not feel entirely real.\\.\\.\nThat the two of them died beyond this point...\\.\\."
+      ]
+    }
+  },
+  "Map097": {
+    "Event002": {
+      "Pages01": [
+        "Another pair of hands emerged from the bathtub\nand pulled the child beneath the water once more."
+      ]
+    },
+    "Event007": {
+      "Pages01": [
+        "\\n<Tamao>Another dead end...\\! I sometimes\nsense Keizo, but my perception is\ndistorted, and I can't reach him...",
+        "\\n<Tamao>How long has it been since the presence on my back\nsuddenly changed from Keizo to Kayako, and I fled...?\\!",
+        "\\n<Tamao>It feels as though I am wandering, lost\nat the bottom of a well...",
+        "\\n<Tamao>!?  \\.\\. A scene is pouring into my mind...?",
+        "\\n<Tamao>Is someone looking down from above...?",
+        "\\n<Tamao>The floor is spinning!?",
+        "\\n<Tamao>W-\\.\\.water!!",
+        "\\n<Tamao>Gbl,\\.\\. glub\\.…\\.…\\.!\\.!",
+        "\\n<Keizo>A faint sound of water...\\! The \\C[1]washing machine\\C[0].\\!\n\\N[2], your guess may have been right!?"
+      ],
+      "Pages02": [
+        "\\n<Keizo>Tamao!!",
+        "\\n<Keizo>Did you...\\.\\. do this\\.…\\.…\\.!\\.!",
+        "We decided to tend to Tamao in the tatami room."
+      ]
+    },
+    "Event009": {
+      "Pages01": [
+        "\\n<Keizo>Come to think of it, an old manga had\na scene where a Demon King was sealed\nin a rice cooker.\\! What was it called...?",
+        "\\n<Keizo>I'd love to seal Sadako\nin this washing machine the same way."
+      ]
+    }
+  },
+  "Map098": {
+    "Event006": {
+      "Pages01": [
+        "\\n<Keizo>...Kayako's presence still lingers inside the drum.\\!\nDamn it, where was she attacking from?",
+        "\\n<Tamao>I would avoid standing in front\nwhen turning on the washing machine.",
+        "\\n<Tamao>I want to throw Sadako in too\nand rinse her \\C[8]\"thoroughly\"\\C[0].",
+        "\\n<Keizo>Heh.\\.\\. How would you throw her in\nwithout standing in front?",
+        "\\n<\\N[2]>It seems monsters have no concern about\n\"entrapment accidents\" in front-loading washers...",
+        "\\n<\\N[2]>I sense a person inside the washing machine...??"
+      ]
+    }
+  },
+  "Map099": {
+    "Event004": {
+      "Pages01": [
+        "\\n<Keizo>Even if we turn back, who knows where we'll emerge?\nNot now that the monster has become serious.",
+        "\\n<Keizo>If we'll be lost either way,\nlet's keep moving forward."
+      ]
+    }
+  },
+  "Map101": {
+    "Event005": {
+      "Pages01": [
+        "\\n<\\N[2]>I never expected it to disguise itself as a door...\\.\\.\nMr. Keizo, you saved me!\\!\nYou pulled my shoulder back just in time...",
+        "\\n<Keizo>Don't let a monster catch you by surprise.\nBe the one who surprises the monster!\\!\n...Honestly!",
+        "\\n<Keizo>Whoa,\\.\\. the monster merged with the door\nand disguised itself!",
+        "\\n<\\N[2]>I never imagined the monster had become a door...!"
+      ]
+    },
+    "Event006": {
+      "Pages01": [
+        "\nThere is some kind of article here.\\!\nIt appears to feature a comedy-answer contest.",
+        "Prompt:\n\"At Rio's closing ceremony, Luigi\nSadako appeared beside Abe Mario!\n What did she do?\"",
+        "Answer:\n\"As Abe Sada, she enjoyed hunting dangerous mushrooms.\""
+      ]
+    }
+  },
+  "Map102": {
+    "Event001": {
+      "Pages01": [
+        "\\n<\\N[2]>We need to bring the VCR..."
+      ]
+    },
+    "Event005": {
+      "Pages02": [
+        "\\n<Keizo>...That's the television and VCR I prepared.\\!\nThey even arranged all the wiring neatly.",
+        "\\n<\\N[2]>It looked newer than the model I saw before,\nso I had wondered why.\\!\nWould even a monster want to upgrade its television?",
+        "\\n<Keizo>Who knows.\\.\\. I'll carry the television.\\.\\.\nTamao,\\.\\. you can at least carry the remote, right?",
+        "\\n<Tamao>You certainly work a blind girl hard.\\!\n...The culprit who stole the television\nmay indeed have been this mansion's monster.",
+        "\\n<Tamao>A little of its presence\nstill lingers on this remote.",
+        "\\n<Keizo>\\N[2], you take the VCR.",
+        "\\n<\\N[2]>The tatami cell is \\C[1]behind the bookcase\nin the far room ↑, then → from the entrance hall\\C[0].",
+        "\\n<Keizo>You showed me earlier; I know!\\.\\.\nHonestly, what a hidden room that was.",
+        "\\n<Tamao>If you don't hurry, you'll die."
+      ],
+      "Pages03": [
+        "Obtained the VCR.\\!\nI also decided to take a suitable videotape\nfrom here for test playback.",
+        "\\n<\\N[2]>Something is caught in the tape slot.\\!\n...Hair?",
+        "\\n<\\N[2]>And what is this notebook...?",
+        "\\n<\\N[2]>It appears to be a diary, but why\nwas it on the VCR...?"
+      ]
+    },
+    "Event012": {
+      "Pages01": [
+        "\\n<\\N[2]>Mr. Keizo, what about the microwave?",
+        "\\n<Keizo>Toshio's father (Takeo Saeki),\nafter killing his wife Kayako and his son Toshio...",
+        "\\n<Keizo>Did I mention that he even killed Toshio's\nbeloved cat, Mā, by putting it in the microwave?\\.\\.",
+        "\\n<Keizo>I remembered people online\nmaking jokes about how it happened.",
+        "\\n<Tamao>\"Out of spite, Takeo Saeki tried to use the microwave\nto make māyu from Mā,\"\\.\\. right?",
+        "\\n<Tamao>You really love those,\\.\\. don't you, Keizo?\\.\\.\nThose kinds of dark jokes.",
+        "\\n<Keizo>That doesn't mean\nI want to make fun of Mā.",
+        "\\n<Tamao>Speak of the devil.",
+        "\\n<Keizo>Hey.\\.\\. Sorry we were talking about you.\\!\nThis guy (\\N[2]) brought you up first,\nso scratch him before me.",
+        "\\n<\\N[2]>!!??",
+        "\\n<Keizo>Give Toshio our regards.",
+        "\\n<\\N[2]>I sense a person at my feet...??",
+        "\\n<\\N[2]>There seems to be a monster\nthat attacks differently from the others..."
+      ]
+    },
+    "Event015": {
+      "Pages01": [
+        "\\n<Keizo>If there is anything drinkable inside,\nthat would be all the more reason to be wary.",
+        "\\n<Tamao>And yet you sound like you want a drink.",
+        "\\n<Keizo>Something to look forward\nto\\.\\. if we make it back alive.",
+        "\\n<\\N[2]>I sense a person inside the refrigerator...??"
+      ]
+    }
+  },
+  "Map103": {
+    "Event004": {
+      "Pages01": [
+        "\\n<Mika>Oh, \\N[2]?\\!\nI found something like this here...",
+        "\\n<\\N[2]>Rather than a diary, this seems to be\nan observation log about a man named Kobayashi.",
+        "\\n<\\N[2]>(I saw the same thing in the living room earlier...)",
+        "\\n<Mika>I wonder who wrote it.",
+        "\\n<\\N[2]>There is a name on the back. Let me see...\\!\nKawamata...\\| Kayako.\\|\\^",
+        "The notebook that should have been in my hands\nhad vanished along with the monster.",
+        "\\n<\\N[2]>Did Mika truly die after all...?",
+        "Pit the old hag (the monster)\nagainst the old hag herself!",
+        "\\n<\\N[2]>I thought I heard Mika's voice just now...\\!\nWas I imagining it...?"
+      ]
+    }
+  },
+  "Map104": {
+    "Event012": {
+      "Pages02": [
+        "\\n<Keizo>Hurry to the \\C[1]front entrance\\C[0].",
+        "\\n<\\N[2]>................................\\!\nI'm sorry, but something is bothering me...!",
+        "\\n<Keizo>Hey, \\N[2]!!",
+        "\\n<Keizo>We emerged somewhere else...!?"
+      ]
+    },
+    "Event018": {
+      "Pages01": [
+        "\\n<Keizo>...I see. You're the client's son.",
+        "\\n<\\N[2]>Is something there...?",
+        "\\n<Tamao>It seems to be your dead friend.\\!\nHe's saying \"Takuro\".",
+        "\\n<Keizo>...I see. It certainly looks dangerous up there.\\!\nHey, \\N[2]. Don't go upstairs right now.\nThat's a warning from your friend.",
+        "\\n<Tamao>Definitely. Up there...",
+        "\\n<\\N[2]>……?",
+        "\\n<\\N[2]>Even if his feelings are clearly \"present\",\nit is disorienting when his physical body is not...\\!\nTakuro, I understand.\\.\\. I will not go upstairs yet.",
+        "\\n<\\N[2]>I do not know why,\nbut I feel discouraged from going farther...?"
+      ],
+      "Pages02": [
+        "\\n<Keizo>...Why am I taking a stroll?\\!\nHas my body grown old before my mind...?"
+      ]
+    },
+    "Event019": {
+      "Pages01": [
+        "\\n<Tamao>Look at him. Already dead, and still scared.",
+        "\\n<Keizo>Ha-ha. Even the dead can be afraid. He\nstayed to guard this place for his friend\ninstead of fleeing. Give him credit for that.",
+        "\\n<Keizo>It's your friend who was killed\nby the monster here.\\.\\. \"Takeshi\",\\.\\. apparently.",
+        "\\n<\\N[2]>……!!",
+        "\\n<Keizo>Take my advice.\nLet's investigate upstairs later.",
+        "\\n<\\N[2]>Takeshi, I am sorry that it still does not feel real,\nbut thank you for your concern.\\!\nI will not go upstairs yet.",
+        "\\n<\\N[2]>(So a Buddhist altar or memorial portrait is needed\nto make it easier to speak to the deceased.\\!\nI finally understand...)"
+      ]
+    },
+    "Event020": {
+      "Pages01": [
+        "\\n<\\N[2]>Let us examine the front door\n\\C[1]after escaping the monster\\C[0]!"
+      ],
+      "Pages03": [
+        "\\n<Tamao>............\\.\\. It's coming!!"
+      ]
+    },
+    "Event021": {
+      "Pages01": [
+        "\\n<Keizo>You two did well!\nGo hide somewhere now!",
+        "\\n<Keizo>I thought we could catch Toshio,\nbut not like that.\\! We'll search upstairs first."
+      ]
+    },
+    "Event023": {
+      "Pages01": [
+        "\\n<\\N[2]>Mr. Keizo, can we open the front entrance?\\!\nThe monster that appears strongest\nmay have placed a powerful lock on it...",
+        "\\n<Keizo>I'll focus all my spiritual\npower on one point in the lock.",
+        "\\n<Keizo>At that instant, Tamao, turn the knob.\\!\n\\N[2], ram the door the moment the knob turns.",
+        "\\n<Keizo>Sorry I didn't think of this in the tatami\nroom.\\! We get only one unrehearsed\nattempt. I'm counting on you!!"
+      ]
+    },
+    "Event025": {
+      "Pages02": [
+        "\\n<\\N[2]>What look like cat ears\nappear to be bumps derived from the square monster.",
+        "\\n<Keizo>We're the ones who got the lumps!?",
+        "\\n<Tamao>Your commentary is annoying."
+      ]
+    }
+  },
+  "Map105": {
+    "Event004": {
+      "Pages01": [
+        "        Inside the drawer was what looked like a child's drawing.\\!\n        The figure's face resembled Ao Oni's.\\!\n        \"Dad\"",
+        "\\n<\\N[2]>What relationship could this person called \"Dad\"\nhave with Ao Oni...?",
+        "\\n<Keizo>If he's \"Dad\", he must be the master of the mansion.\\!\nThe person we glimpsed in the test video (inside\nthe tatami cell) had a much more human-looking face.",
+        "\\n<Tamao>Many parts of Ao Oni's presence are inconsistent...",
+        "\\n<Tamao>We still don't know whether \"Dad\" himself is Ao Oni,\nor Ao Oni merely adopted \"Dad's\" appearance.\\!\nWe cannot tell yet...",
+        "        Inside the drawer was what looked like a child's drawing.\\!\n        The figure's face resembled the mansion monster's.\\!\n        \"Dad\"",
+        "\\n<\\N[2]>What relationship could this person\ncalled \"Dad\" have with\nthe mansion's monster...?",
+        "\\n<Keizo>So this monster's face\nresembles the master of the mansion.",
+        "\\n<Tamao>Like a dog growing to resemble its owner?"
+      ]
+    },
+    "Event005": {
+      "Pages01": [
+        "\\n<Keizo>Hey. You're in just the right place.\\!\nStay there. Don't move... all right?",
+        "\\n<Keizo>Since Tamao is safe after all,\nI decided to treat you too, after Mā.",
+        "\\n<Keizo>If it worked, the memories of your father's violence\nshould remain, but the pain of your injuries should\nfeel like nothing more than a memory from the past.",
+        "\\n<Keizo>I'm surprised too.\nI never imagined I would even consider\ntreating any of you.",
+        "\\n<Keizo>Thank Mā.\\! Despite the horrible abuse and resentment\nit endured in life, to my knowledge,\nMā has never directly harmed anyone.",
+        "\\n<Keizo>That's what made me willing to show mercy.",
+        "\\n<Keizo>Though perhaps that's because you, its owner,\nwere always doing the cursing in its place.",
+        "\\n<Keizo>Tell Kayako\nthat if she comes out quietly, we'll treat her.\\.\\.",
+        "\\n<Keizo>Remove the bodily suffering she carries,\nand we can weaken one part of her desire to curse.\\!\n...Though I only realized that moments ago.",
+        "\\n<Keizo>Mercy may\\.\\. be another tool.\\! ...One that can\nstop the curse's chain and spread for good.",
+        "\\n<Tamao>...So about 20% mercy and 80% strategy?",
+        "\\n<Keizo>Exactly.\\! Until moments ago, I had neither\nthat 20% nor that 80%.\\! If this works,\nthe power of cats truly is remarkable.\\.\\."
+      ]
+    }
+  },
+  "Map107": {
+    "Event001": {
+      "Pages01": [
+        "\\n<Keizo>(Someone is in that room.\\! They don't seem hostile...)"
+      ]
+    },
+    "Event004": {
+      "Pages01": [
+        "\\n<Keizo>Who are you? You seem to be\nsuppressing your presence.",
+        "\\n<Keizo>Your presence resembles Sadako's, but I\nhave no intention of harming someone\nwithout hostility.\\! Let me speak with you.",
+        "\\n<Keizo>...I see.\\! So you are the original...\nSadako before she became a monster...\\.\\. a living human.\\!\nAnd you were possessed by a monster from birth...",
+        "\\n<Keizo>The original monster adopted your\nform, then merged with the negative\nside of your personality, starting with\nyour grudges and resentment, to become...",
+        "\\n<Keizo>the present...\\.\\. \"Cursed Sadako\", the monster.",
+        "\\n<Keizo>...For now, I believe you.",
+        "\\n<Keizo>...What about this note?",
+        "\\n<\\N[2]>Why does the space directly ahead\nfeel somehow wrong...?"
+      ]
+    }
+  },
+  "Map108": {
+    "Event004": {
+      "Pages01": [
+        "...\\N[2],\\!\n...\\N[2]!!",
+        "\\n<Takuro>How long are you going to sleep?",
+        "\\n<Mika>How can you sleep so soundly\nin a place like this haunted house?\\!\nDo you have steel wool growing around your heart?",
+        "\\n<Takeshi>On top of \"Brainiac\",\nshould we call you \"Steel-Wool Heart Guy\"?\\.\\.",
+        "\\n<Takuro>Ha-ha. He could probably polish things\noutside the kitchen too.",
+        "\\n<\\N[2]>I am sorry I worried you.\nShall we go home now?",
+        "\\n<\\N[2]>Was it...\\.\\. a dream?",
+        "\\n<\\N[2]>I should have fallen asleep in my own room,\nyet this is a room in that mansion...",
+        "\\n<\\N[2]>In the unlikely event that this is not a dream...",
+        "\\n<\\N[2]>\\C[1]I should take the stairs down to the first floor,\nthen leave through the entrance (↓) at the bottom\\C[0].\\!\n...I hope I can get out."
+      ]
+    },
+    "Event009": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "Head to the Front Door",
+          "Option02": "Try Going Back to Sleep"
+        }
+      },
+      "Page03": {
+        "Choice001": {
+          "Option01": "Take the Futon",
+          "Option02": "Take a Moment"
+        }
+      },
+      "Pages01": [
+        "\\n<\\N[2]>If I close my eyes once more,\nwill I wake up in my room...?",
+        "\\n<\\N[2]>No, falling asleep now\nmay not be wise..."
+      ],
+      "Pages02": [
+        "\nA note was found between the mattress and the futon."
+      ],
+      "Pages03": [
+        "\\n<Tamao>Wait. Are you going to use the bedding you\nwere sleeping on earlier? Your presence\nstill lingers on it, so I can tell.",
+        "\\n<\\N[2]>For some reason, the other rooms\nhave only mattresses fixed to their beds.",
+        "\\n<\\N[2]>I am sorry, but this is the only bedding we can carry\ndown to the tatami room, which favors our escape...",
+        "\\n<Keizo>All right.\\.\\. Any selfish child\nwho acts ba~\\.\\.dly gets a\\! scar~\\.\\.y oni...",
+        "\\n<Tamao>It came because you told that story, Keizo!!",
+        "\\n<Keizo>Where was it hiding, reading the mood...?",
+        "\\n<\\N[2]>So, if it wishes, it truly can\nappear nearby in an instant...!",
+        "\\n<Keizo>(One-on-one, I have no chance, just\nas with Sadako or Kayako...\\! What do I do...!?)",
+        "\\n<Keizo>It swallowed Sadako whole!?",
+        "\\n<Keizo>............!!!!",
+        "\\n<\\N[2]>Mr. Keizo!!",
+        "\\n<Keizo>Whoa, this is exactly when we should run!\nTamao, get on my back!",
+        "\\n<Tamao>It can't be helped!?",
+        "\\n<\\N[2]>If Ao Oni is here, then \\C[1]through the front entrance!",
+        "\\n<Keizo>\\C[1]We can get out!!",
+        "\\n<Keizo>See ya!!"
+      ],
+      "Pages04": [
+        "\nObtained the note."
+      ]
+    }
+  },
+  "Map109": {
+    "Event004": {
+      "Pages01": [
+        "\\n<Keizo>...I just drove Kayako away.\\! She was hiding\ninside the fireplace, waiting for an opening.\\! She\nprobably will not approach this place for a while.",
+        "\\n<Keizo>...\\N[2],\\.\\.\n\\C[2]if you had come alone, she might have attacked you\\C[0].",
+        "\\n<\\N[2]>Why did she retreat?\\.\\.\nYou said she was strong enough\nto kill every one of us if she attacked...",
+        "\\n<Keizo>Monsters have something in common with wild beasts.\nIf you seize the initiative,\nsometimes you can drive away an opponent",
+        "\\n<Keizo>...even one you could never defeat alone.",
+        "\\n<Keizo>The battle is decided before they become serious.",
+        "As Mr. Keizo said that,\na thin sheen of sweat formed on his brow."
+      ]
+    }
+  },
+  "Map110": {
+    "Event004": {
+      "Pages01": [
+        "\\n<Keizo>...You,\\.\\. don't stay here forever.\nGo into town and date a handsome wandering spirit.\\!\nYou have a cute face, after all.",
+        "\\n<Tamao>She seems to be a victim of this mansion's monster.",
+        "\\n<Keizo>She's someone who died here.\n\\N[2], she says she's your friend.",
+        "Hearing that, I pictured my friend Mika,\nwho was attacked by the blue monster in this room.",
+        "\\n<Keizo>...I see. Even if you leave, the mansion\nsuddenly pulls you back.\\.\\. Even\nas a soul...\\! What a troublesome curse.",
+        "\\n<Keizo>Your boyfriend's father hired me to exterminate\nthe monster here. Wait a little longer.\\! If it\ngoes well, I'll arrange for you to pass on.",
+        "\\n<Keizo>Don't look so troubled.\\!\nIf you see the spirits of any other victims,\ntell them. I'll take care of all of you together.",
+        "\\n<Tamao>Try not to die a second time before then.\\!\nThis mansion's curse seems to target souls too.",
+        "\\n<\\N[2]>(I would like to understand\nthat conversation later...)",
+        "From the way Mr. Keizo spoke,\nI chose to believe that the deceased Mika was here.",
+        "Until a monster actually attacked\nme in this mansion days ago, I did\nnot believe in monsters or ghosts.\nNow I acknowledge their existence",
+        "as naturally as that of oxygen or carbon dioxide.\\!\nEven I find that strange.",
+        "\\n<\\N[2]>Was Mika truly killed here\nby that blue monster?\\!\nThere is not even a trace of blood...",
+        "\\n<\\N[2]>It still does not...\\.\\. feel real..."
+      ]
+    }
+  },
+  "Map111": {
+    "Event008": {
+      "Pages01": [
+        "\\n<Keizo>...Let's search this place a little more."
+      ]
+    },
+    "Event010": {
+      "Pages02": [
+        "\\n<Tamao>Keizo, I sense \\N[2]!",
+        "\\n<Keizo>That's...\\.\\. \\C[1]toward the tatami room\\C[0]. Good!",
+        "\\n<Tamao>Also... I faintly sense Kayako.\\!\nShe seems less murderous than usual...",
+        "\\n<Keizo>Did fighting Ao Oni and Sadako leave her\nvulnerable?\\! Then extracting \\N[2]\nwill be easier.\\.\\. Now is our chance.",
+        "\\n<Keizo>(Or perhaps...)"
+      ]
+    },
+    "Event013": {
+      "Pages01": [
+        "\\n<Keizo>Are you Toshio's friend!?",
+        "\\n<Keizo>...For now, it doesn't look\nas though she's going to attack us."
+      ]
+    },
+    "Event025": {
+      "Pages02": [
+        "\\n<Keizo>Kayako.\\!\nThis is our first time meeting face-to-face.",
+        "\\n<Keizo>...Where is Tamao?\\!\nToshio took her,\nso you, his mother, must know.",
+        "\\n<Keizo>Kayako.\\!\nThis is our first time meeting face-to-face.\\!\n...I only just thought of this, but I have a deal.",
+        "\\n<Keizo>If Tamao is still alive, return her.\\!\nReturn her unharmed, and I'll use my Buddhist arts\nto heal your physical injuries.",
+        "\\n<Keizo>More precisely, spiritual surgery\nwill remove the \"belief that you are still injured\".\nThat is essentially how it works.",
+        "\\n<Keizo>These are no longer wounds in living\nflesh. If we remove the vivid pain\nfrom your memories of being injured, you\nshould be able to exist more comfortably.",
+        "\\n<Keizo>In fact, I started by healing that one's injuries\nfrom being put in the microwave.",
+        "\\n<Keizo>(Without the suffering of their wounds, their\ndesire to curse may weaken, making this easier.)",
+        "\\n<Keizo>(If I'm not too late, Tamao may still be saved...)",
+        "\\n<Keizo>We've treated you as enemies plenty, I admit,\nbut this is not a bad offer.\\!\nWell,\\.\\. are you interested...?",
+        "\\n<\\N[2]>As for Tamao's whereabouts...\\!\nThis is only a hunch,\nbut judging by Kayako's present actions, perhaps...",
+        "\\n<Keizo>I see. An escape veteran has sharp instincts.",
+        "\\n<Keizo>Let's \\C[1]return to Ao Oni's mansion\\C[0] and search at once."
+      ]
+    },
+    "Event027": {
+      "Pages01": [
+        "\\n<\\N[2]>When I turn around, she vanishes.\\!\nDo monsters enjoy children's games?\nLet me think...",
+        "\\n<\\N[2]>\"Red Light, Green Light\".",
+        "\\n<Keizo>Heh. And you say it with a straight face.\\! ...Now\nI understand how you survived a monster mansion.",
+        "\\n<\\N[2]>…………?"
+      ]
+    },
+    "Event031": {
+      "Pages01": [
+        "\\n<Keizo>A makeover?\\! I'll \"fix\" you up some more.",
+        "\\n<Keizo>If the technique worked, your visible injuries should\nnow be nothing more than special-effects makeup.\\!\nRemove them whenever you like.\\.\\. By your own will.",
+        "\\n<Keizo>If you agree to pass on, do it soon.\\!\n...Otherwise, we'll have to use a certain method\nto seal you together with the other monsters.",
+        "\\n<Keizo>What's wrong, Toshio? The wound I just healed\nis already starting to reopen.",
+        "\\n<Tamao>...Neither Sadako nor Ao Oni wounded Toshio.\\!\nIt is \"something\" coming from inside you...\\!\nAs if another curse is infecting you yourselves...",
+        "\\n<Keizo>Just as you curse other people,\nperhaps some \"thing\" is cursing you.",
+        "\\n<Keizo>If you feel something trying to tear into you,\n\"reject it\" with all your strength.\\! ...Understood?",
+        "\\n<Tamao>...Those weren't the usual Kayako and Toshio.",
+        "\\n<Keizo>I hope we can keep pushing through\nby proving that \"healing wins\"...\\!\nI'd be delighted if they all agreed to pass on.",
+        "\\n<Tamao>After cursing so many people to death,\nthey get to pass on...?",
+        "\\n<Keizo>Well,\\.\\. even a violent criminal receives treatment\nfor injuries before or after arrest.",
+        "\\n<Keizo>If we can handle even one\nof the three great monsters, that's a major victory.",
+        "\\n<Keizo>After they pass on, we'll leave their judgment\nto the Buddhas whose power we borrow."
+      ]
+    },
+    "Event039": {
+      "Pages01": [
+        "\\n<Keizo>...Sadako's presence still lingers.\\!\nWhat was she doing here...?"
+      ]
+    },
+    "Event044": {
+      "Pages01": [
+        "\nThe entrance is firmly sealed.",
+        "\\n<Keizo>...The presence ahead is unstable.\nWe should not open it."
+      ]
+    },
+    "Event049": {
+      "Pages01": [
+        "\\n<\\N[2]>Mika...",
+        "\\n<Keizo>\\N[2], be quiet and watch...",
+        "\\n<Keizo>Good, the presence is gone. It should be safe now.",
+        "On the back of the door was a handprint\nfar larger than any human hand.",
+        "\\n<Keizo>Don't think hiding your form but not your presence\nwill fool me.\\.\\. Ao Oni...",
+        "\\n<Keizo>Well, the saving grace is that it apparently\nwasn't serious about attacking.",
+        "\\n<Keizo>Good thing it wasn't serious about attacking us."
+      ]
+    },
+    "Event051": {
+      "Pages01": [
+        "\\n<Keizo>Mā.\\! Thinking about it, you suffered\nhorrible collateral damage in life.\\! Being\nsentenced to a microwave while still alive...",
+        "\\n<Keizo>That's right. My Buddhist arts can remove\nthe painful memory of your final moments and give\nyou peace.\\! There, there.\\.\\. Hold still, all right?"
+      ]
+    }
+  },
+  "Map112": {
+    "Event001": {
+      "Pages02": [
+        "\\n<Tamao>Keizo, this one is no good. Probably\nthe next one too...\\.\\. They're sealed with about\nas much power as the front entrance.",
+        "\\n<\\N[2]>What about \\C[1]the shoji door ↑\\C[0]?\\! I checked it\nbefore reuniting with you. Even if sealed,\nit has no lock, so it may open more easily...",
+        "\\n<Tamao>You should have said so earlier!!",
+        "\\n<Keizo>If all three of us combine our strength,\nwe may \\C[1]open the shoji door ↑\\C[0]. Let's try."
+      ]
+    },
+    "Event003": {
+      "Pages02": [
+        "\\n<Keizo>Tamao, \\N[2]. Once I cast my art on the door,\nopen it in one motion!"
+      ]
+    },
+    "Event009": {
+      "Pages04": [
+        "\\n<Keizo>If Sadako and the others hadn't come,\nKayako would have killed you and Tamao by now.\\!\nI'm sorry I took my eyes off you.",
+        "\\n<\\N[2]>I am sorry.\\.\\. I was supposed to watch over Tamao,\nbut it appears I fell asleep briefly.\\!\nWhen I opened my eyes, I was in this tatami room...",
+        "\\n<Tamao>What a completely useless guide!",
+        "\\n<Keizo>Ha-ha, even after my apology, Tamao\nis still Tamao.\\! But if you proclaim\nit too loudly, you might summon...",
+        "\\n<Tamao>Will you say, \"The Namahage is coming\", next?",
+        "\\n<Keizo>That hair...\\.\\.\nDoes it want to read the room that badly...?",
+        "\\n<Tamao>...I'll call you \"Keizo\nthe Oni Summoner\"\\.\\. from now on.",
+        "\\n<Keizo>Right back at you.",
+        "\\n<\\N[2]>Its traits closely resemble Kayako's hair.\nIt certainly has a Namahage-like appearance.",
+        "\\n<Tamao>Keizo, Ao Oni's eyes!!",
+        "\\n<Keizo>\\N[2], don't look into its eyes!!",
+        "\\n<Keizo>Damn,\\.\\. even without looking directly,\nit paralyzed us for an instant!?",
+        "\\n<\\N[2]>……??",
+        "\\n<Keizo>This is...\\.\\. Sadako's ability.\\! At worst, it\ncan kill you by stopping your heart.\\! Luckily,\nAo Oni does not seem to have mastered it yet."
+      ],
+      "Pages05": [
+        "\\n<Keizo>Keep as much distance as possible\nwhile we run, in case it paralyzes us!!"
+      ],
+      "Pages07": [
+        "\\n<Keizo>Neither one opens again...??",
+        "\\n<Tamao>...It's coming!!",
+        "\\n<Tamao>...I sense Sadako, Kayako,\\.\\. and... Ao Oni!!",
+        "\\n<Keizo>I revised my prediction,\nbut they really did merge into one!",
+        "\\n<\\N[2]>It has become muscular overall.\nPerhaps Ao Oni's influence is especially strong.\\!\nIt resembles a lightweight women's wrestler.",
+        "\\n<Keizo>What an unwelcome muscular beauty!",
+        "\\n<Keizo>Are you serious...!!",
+        "\\n<\\N[2]>...\\.\\. Mr. Keizo,\n\\C[1]when the larger oni comes,\nwhy don't we make it strike the door?\\!",
+        "\\n<\\N[2]>With that much mass,\\.\\. if this works,\nit may break the door for us.",
+        "\\n<Keizo>So we'll literally pit a monster against it.",
+        "\\n<Keizo>Heh,\\.\\. I like it!  \\.\\. Let's guide it carefully!"
+      ]
+    },
+    "Event014": {
+      "Pages01": [
+        "\nThe door to the kitchen opened!!",
+        "\nThe door to the hallway opened!!",
+        "\nThe upper entrance ↑ opened!!"
+      ]
+    }
+  },
+  "Map113": {
+    "Event001": {
+      "Pages01": [
+        "\\n<Keizo>Judging from the outside, the second floor\nof Kayako's house is not very large.\\! \\C[1]Let's\nsearch here before checking the first-floor side."
+      ]
+    },
+    "Event011": {
+      "Pages01": [
+        "\\n<Keizo>Until just a moment ago,\nI thought I sensed Tamao\nsomewhere here...",
+        "\\n<Keizo>It suddenly turned back.\nWhat is it planning...?\\!\nNever mind. Let's leave this place quickly.",
+        "However, we discovered that\nAo Oni was waiting beyond the front door.",
+        "After discussing it, we decided to follow\nthe arrows apparently marked on the floor and search\nthe second floor of Kayako's residence.",
+        "\\n<\\N[2]>Perhaps Ao Oni's objective was to guide\nus here.\\! I cannot explain it, but perhaps\nit has another reason too...",
+        "\\n<Keizo>Who knows?\\.\\.\nThere is no way to read its thoughts.",
+        "\\n<Keizo>If you're right,\nwhat does it want us to do here?\\.\\.\n...Damn it."
+      ]
+    },
+    "Event012": {
+      "Pages01": [
+        "\\n<Keizo>This direction\nmust be far too dangerous now."
+      ]
+    },
+    "Event013": {
+      "Pages01": [
+        "\\n<\\N[2]>There is a hole in the ceiling.\nWe could use this bookcase as a ladder to climb up...",
+        "\\n<Tamao>Kayako's presence is stronger above than here...\nBut it doesn't feel as if she herself is there.",
+        "\\n<Keizo>According to the plans for Kayako's house,\nthe attic where she was killed and thrown\nis directly above us.",
+        "\\n<Keizo>Since we cannot leave,\nthis is the only place that may lead to progress.",
+        "\\n<Keizo>If we cannot go back, we can only move\nin whichever direction seems forward.",
+        "\\n<Tamao>\\N[2], go first.\nI'll climb using the traces\non the places you touched as my guide.",
+        "\\n<\\N[2]>I see...\nThen perhaps I can help you from above...",
+        "\\n<Keizo>\\N[2], don't worry.\nTamao is tough when it comes to this.",
+        "\\n<Keizo>And if she slips,\nI'll catch her with a princess carry.",
+        "\\n<Tamao>Keizo, you're disgusting.",
+        "\\n<Keizo>\\N[2], we shouldn't linger.\nLet's leave by the \\C[1]front entrance\\C[0] and finish this."
+      ]
+    },
+    "Event022": {
+      "Pages01": [
+        "\\n<Keizo>This presence...",
+        "\\n<\\N[2]>(The layout differs from my previous visit...!?)",
+        "\\n<Keizo>This floor plan...!!",
+        "\\n<Keizo>...\\N[2], let's descend the stairs once more.",
+        "\\n<Keizo>I see... We emerged at the previous location.",
+        "\\n<Keizo>Apparently, every time we descend the stairs, we\nalternate between the second floor of Ao Oni's\nmansion and the first floor of Kayako's house.",
+        "\\n<\\N[2]>What is \"Kayako's house\"?",
+        "\\n<Keizo>A house where anyone who enters\ndies from Kayako's curse.",
+        "\\n<Keizo>To avoid being cursed when we scouted it,\nwe only opened the front door from outside\nand checked the first-floor layout and presence.",
+        "\\n<Keizo>Kayako didn't just move here.\nShe seems to have recreated her former house's layout\nusing materials from this mansion.",
+        "\\n<\\N[2]>Perhaps she was deeply attached to her old home...",
+        "\\n<Keizo>First we'll search above us,\n\\C[1]on the second floor of Kayako's house."
+      ]
+    },
+    "Event024": {
+      "Pages01": [
+        "Inside the drawer\nis a handheld game system colored much like Ao Oni.\n\n",
+        "A cartridge called \"RPG Maker Fes\"\nis inserted in the system.",
+        "\\n<Keizo>This presence...\\.\\. There are two kinds of Toshio.\\!\nThe familiar kind, and\nanother that feels like an ordinary child's spirit.",
+        "\\n<\\N[2]>Apparently, games created with this software\ncan be distributed.",
+        "\\n<Tamao>Distributing games...\\.\\. a new way to spread a curse.",
+        "\\n<\\N[2]>That seems rather harsh...\\.\\.\nCould he simply want to try making a game?",
+        "\\n<Keizo>Heh.\\.\\. Ignorance can be kind.\\!\nMaybe it's time we purified our own way of thinking.\\.\\.",
+        "\\n<Tamao>That doesn't sound like you...",
+        "\\n<Tamao>It seems the non-monster Toshio\nis the one who often uses the game system.",
+        "\\n<Tamao>...I can also see the monster version beside him,\npeering over with interest...",
+        "\\n<Keizo>It didn't seem like the type,\nbut it plays games normally.",
+        "\\n<\\N[2]>A friend of mine uses this software..."
+      ]
+    },
+    "Event026": {
+      "Pages01": [
+        "There is a notebook in the drawer.\\!\nIt appears to contain organized ideas for a game.",
+        "\\n<Keizo>This presence...\\.\\. Is this Toshio's notebook?\nBut it feels like the spirit of an ordinary child.",
+        "\\n<Keizo>Toshio, so even you\nenjoy ordinary games...\\!\nAnd you're a creator, no less.",
+        "\\n<Tamao>I don't know what the notebook says,\nbut its presence is roughly nine parts normal Toshio\nto one part monster Toshio.",
+        "\\n<Tamao>If everything in the notebook became real,\nthat one-tenth might place some kind of curse on you."
+      ]
+    },
+    "Event028": {
+      "Pages01": [
+        "There is a sketchbook on the shelf.\\!\nAbout half the drawings feature a black cat.",
+        "\\n<Keizo>The drawings carry...\\.\\. Toshio's presence.\\!\nTwo kinds: the familiar one, and one\nresembling an ordinary child's spirit.",
+        "\\n<\\N[2]>There are two distinct drawing styles.\\!\nOne is an ordinary child's drawing, but the other...\\!\nhas an ominous intensity.",
+        "\\n<Tamao>I cannot see the drawings directly, but the monster's\nart... radiates the unfulfilled regrets of many\nchildren, with Toshio at their head.\\! I wonder why.",
+        "\\n<Keizo>Does Toshio have some mastermind behind him too...?"
+      ]
+    }
+  },
+  "Map114": {
+    "Event002": {
+      "Pages01": [
+        "On the bottom of the safe,\n\\C[10]Birthday\n\\C[0]is written.",
+        "\\n<Keizo>What do you intend to do\nby putting Kayako's notebook in there?",
+        "\\n<\\N[2]>I do not know myself, but somehow...\nI feel we only need to set the combination now...\\.\\.\\."
+      ],
+      "Pages02": [
+        "\\n<\\N[2]>I believe the bottom of the safe\nwas marked \\C[10]Birthday\\C[0]...",
+        "\\n<Keizo>Kayako's presence grew weaker...!?",
+        "\\n<Tamao>I think she still has more than enough power\nto curse all of us to death, though...",
+        "\\n<Keizo>\\N[2], you're surprisingly easy\\.\\. to influence.\\!\nBut who was influencing you...??",
+        "\\n<\\N[2]>………………………………",
+        "\\n<\\N[2]>Apparently, the safe will not lock\nunless we enter the correct number.",
+        "\\n<Keizo>That's the opposite of an ordinary safe.",
+        "\\n<Keizo>If we must enter something, given the safe's\nattic location and the word \"Birthday\",\nit must be \\C[1]Kayako's date of birth\\C[0].",
+        "\\n<Tamao>This is where Kayako's husband hid her body\nafter murdering her...",
+        "\\n<\\N[2]>I am certain the month and day\nare \\C[1]\"0408\"\\C[0].\\!\nHer notebook contained an entry suggesting that.",
+        "\\n<\\N[2]>As she is not from a distant historical era,\nher birth year is probably \\C[1]\"19**\"\\C[0]...",
+        "I suddenly thought to check\nthe final entries in the diary.",
+        "\\n<\\N[2]>If the combination is her birth date, it must be\n\\C[1]\"19**0408\"\\C[0].\\!\nThe remaining two digits are..."
+      ]
+    },
+    "Event004": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "Nothing in Particular",
+          "Option02": "I Might Know Something..."
+        }
+      },
+      "Pages01": [
+        "\\n<Keizo>If everything is going according\nto the monsters' plan, we probably \\C[2]cannot\nturn back after proceeding\\C[0].\\! \\N[2],\\.\\.\nis there anything you forgot to investigate?",
+        "\\n<Tamao>Keizo, ahead of us...!!",
+        "\\n<Keizo>Tamao, prepare yourself.\nWe'll simply do everything we can.",
+        "\\n<Keizo>Also, keep your awareness closed off. A direct\nblast of the curse's evil energy could\noverwhelm you.\\! \"In for a penny\"... no, rather...",
+        "\\n<Keizo>If we hesitate, the monsters will move first.\\!\nBe quick.",
+        "\\n<Keizo>In for Kaya, in for Sada...!"
+      ]
+    }
+  },
+  "Map115": {
+    "Event001": {
+      "Pages01": [
+        "\\n<Keizo>This is sealed by the strongest power yet."
+      ]
+    },
+    "Event002": {
+      "Page01": {
+        "Choice001": {
+          "Option01": "Proceed"
+        }
+      },
+      "Pages01": [
+        "\\n<Tamao>Keizo, I faintly sense the client.",
+        "\\n<Tamao>\\C[1]Somewhere on the left shelf.",
+        "\\n<Keizo>We need to bring the client's son here.",
+        "\\n<Tamao>\\C[1]Somewhere on the right shelf.",
+        "\\n<Keizo>That's unexpected.\nThis side seems to be open.",
+        "\\n<Tamao>Ahead... seems to connect somewhere\nin Kayako's house, not Ao Oni's mansion.",
+        "\\n<Keizo>As long as Kayako herself doesn't appear,\nwe'll just leave quickly. Let's go.",
+        "\\n<Keizo>...We should mentally prepare ourselves\nin case we encounter Kayako.",
+        "\\n<Keizo>Not now, Kayako!?",
+        "\\n<Tamao>Keizo, above us!!",
+        "\\n<Keizo>You too...!?",
+        "\\n<Tamao>Kayako isn't directing\nmuch murderous intent toward us...??",
+        "\\n<Tamao>Sadako, Kayako, Ao Oni...\nThey have mixed together into one...!!",
+        "\\n<Keizo>More than that, the shock of the monsters colliding\nseems to have manifested all of Sadako and Kayako's\nbackers (their masterminds) at once.",
+        "\\n<Keizo>Judging by this, \"pit monsters against each\nother and annihilate them\"\\.\\. won't work.\\! I\noverlooked it. I read the situation wrong.",
+        "\\n<Tamao>A curse emitted by every living creature...\\.\\.\nOr rather...",
+        "\\n<Tamao>something like the curse \"itself\"...",
+        "\\n<Tamao>\"The one that curses all to ruin\"...!",
+        "\\n<Keizo>That's a good description.\\! It possesses anyone\nlike a virus, making them curse more than they\never would, and hate more than they ever would.",
+        "\\n<Keizo>A faceless mass of consciousness stripped of its\noriginal identity. That is what it seems to be.",
+        "\\n<Keizo>There was a theory that Sadako's curse was a virus.\nIt wasn't far from the truth.",
+        "\\n<Keizo>I've faintly sensed this thing for some time.\\! Here\nat the very center of the curse, it has become clear.",
+        "\\n<\\N[2]>It reminds me of a black hole.\\!\nIf it were not dangerous, I would like to observe it\nat my leisure.",
+        "\\n<Keizo>If this thing comes after us directly...",
+        "\\n<\\N[2]>...Surely we are not going to fight it?",
+        "\\n<Keizo>Don't be stupid.\\.\\. If we were fantasy\nheroes capable of challenging a final\nboss here, this wouldn't be so difficult.",
+        "\\n<Keizo>Instead, as I said earlier, we'll go outside,\nwhere we have what amounts to a final ward.",
+        "\\n<Keizo>Escaping all the way to where we need to go\nis our version of a final battle!",
+        "\\n<Keizo>The television is the exit.\\.\\. Heh. I see.",
+        "\\n<Keizo>Could we have escaped that room\nbecause Kayako was trying to enter and leave\nthrough the television...?",
+        "\\n<Tamao>I wonder what happened to the monsters.\nThey still don't seem to be following us.",
+        "\\n<\\N[2]>This is our chance."
+      ]
+    },
+    "Event003": {
+      "Pages03": [
+        "\\n<Keizo>So this is the center of Sadako's curse.",
+        "\\n<Tamao>Without a doubt. The same presence\nas the cursed video fills this\nroom.\\! But it is incredibly dense...",
+        "\\n<Keizo>Maybe this is the room shown in the cursed video.",
+        "\\n<\\N[2]>This room...\\.\\. closely resembles one\nI saw in an online video last night.",
+        "\\n<Keizo>Wait... \\N[2], did you also watch the cursed\nvideo while trying to view something else?",
+        "\\n<\\N[2]>Yes. Just as you say,\na video of this room suddenly began playing...",
+        "\\n<\\N[2]>I wondered what it was advertising,\nbut was it some popular paranormal phenomenon?",
+        "\\n<Keizo>Don't get cursed so casually...",
+        "\\n<Tamao>I knew it. I had a feeling.",
+        "\\n<Tamao>If it was last night, we still have\ntime before Sadako comes to kill you\nexactly two days after viewing it.",
+        "\\n<Keizo>...I see. Sadako appeared in that upstairs room\nto keep Ao Oni from taking her prey, \\N[2],\naway from her.",
+        "\\n<Keizo>Though Ao Oni and Kayako\nconsider this place their home territory,\nso even Sadako may be slower to reach it.",
+        "\\n<\\N[2]>Also... it had mostly shelves of tapes and DVDs then,\nnot this many bookcases.",
+        "\\n<Keizo>The bookcases contain nothing but notebooks.",
+        "\\n<Tamao>If they're notebooks, perhaps Kayako influenced them.",
+        "\\n<Keizo>We came all this way.\nI hope we can find a clue\nto use against the monsters...",
+        "\\n<Tamao>Keizo, I faintly sense the client.\\!\n\\C[1]Somewhere on the left shelf.",
+        "\\n<Keizo>Are you serious...!?"
+      ]
+    },
+    "Event005": {
+      "Pages01": [
+        "Shelves holding videotapes, DVDs, and assorted\nnotebooks continue beyond the limit of sight.",
+        "In the distance, the endless rows of shelves\ncurve gently.",
+        "It occurred to me that this room might form a ring,\nand that walking far enough in one direction\nwould bring us back to the same place."
+      ]
+    },
+    "Event006": {
+      "Pages01": [
+        "\\n<Tamao>Keizo!!",
+        "\\n<Keizo>This is...\\.\\. Kayako trapped the souls of her victims\nas clippings in separate notebooks.\\!\nLike a secret stash.",
+        "\\n<Tamao>This DVD seems to contain\na collection of Sadako's victims' souls.",
+        "\\n<Tamao>The souls around here all belong to people\nkilled fairly recently by Sadako or Kayako...",
+        "\\n<Keizo>Well, well. So you came here too, client.",
+        "\\n<Keizo>You got yourself killed doing something\nunnecessary. What about the rest\nof our fee?\\! I may not let you pass on.",
+        "\\n<Keizo>...I see. You arranged a handover.\\.\\. Then it's fine.",
+        "\\n<Keizo>Your son is on another nearby shelf? Understood.\nFor now, move into this mirror.",
+        "While forming ritual signs, Mr. Keizo\nscanned the shelf with a mirror drawn from his robe.",
+        "\\n<Keizo>Good. Let's find the shelf we need.\\!",
+        "\\n<Keizo>Tamao, our only clue is the presence\non the keepsakes the client showed us. Can you do it?",
+        "\\n<Tamao>The son's presence is...\\!\n\\C[1]somewhere on the opposite shelf."
+      ],
+      "Pages02": [
+        "\\n<Tamao>The client's son's presence is...\\!\n\\C[1]somewhere on the opposite shelf.",
+        "\\n<Keizo>A parent and child should pass on together."
+      ]
+    },
+    "Event007": {
+      "Pages01": [
+        "\\n<Tamao>Here. These are the souls\nof people Ao Oni killed recently.",
+        "\\n<Keizo>\\N[2], I collected the souls of your three\nfriends who died in this mansion into the mirror.",
+        "\\n<Keizo>They were inside the mansion until recently,\nbut a monster caught and sealed them here along\nthe way.\\! I'll arrange for them to pass on later.",
+        "\\n<\\N[2]>Thank you.",
+        "\\n<Keizo>Thank the person who hired us\nfor the exorcism.\\! Though you'll have\nto speak through a Buddhist altar now.",
+        "\\n<Keizo>I'm only doing the work our fee covers.",
+        "\\n<Tamao>Keizo, I think we have collected most of the victims'\nsouls that we identified during our investigation.",
+        "\\n<Keizo>Yeah. We even recovered the souls\nof Kobayashi's wife and daughter.",
+        "\\n<Keizo>Maybe we owe it to all the monsters gathering\nin Ao Oni's mansion. It saved us some effort.",
+        "\\n<Keizo>I'd like to take everyone in this room,\nbut this mirror can hold only a few more\nespecially important souls before it's full...",
+        "\\n<Keizo>Now that we've finished this unexpected harvest,\n\\C[1]let's see if we can leave toward ↓.\\!\n\\C[0]We have work to do outside.",
+        "\\n<Keizo>We'll activate the ward set outside the mansion.\\!\nThat will seal the monsters and their curses\ntogether with the other space possessing the mansion.",
+        "\\n<Tamao>The resentment produced by every kind\nof living creature has materialized here\nas videotapes, DVDs, or notebooks...",
+        "\\n<Keizo>Heh. This is the age of online video,\nso before long there may be USB drives, SD cards,\nportable hard drives, and eventually...",
+        "\\n<Keizo>even huge network-server machines\nlined up here as recording media.",
+        "\\n<Tamao>If such things are giving power\nto Sadako, Kayako, and Ao Oni...",
+        "\\n<Tamao>We prepared the strongest ward we possibly could,\nbut it still feels like a desperate gamble.",
+        "\\n<Keizo>Yeah.\\.\\. This isn't something an ordinary medium\ncould ever exorcise...\nComing here made that perfectly clear.",
+        "\\n<Keizo>Without extraordinary means,\nwe probably couldn't inflict even a scratch.",
+        "\\n<Keizo>We'll accept that ward as merely a delaying\ntactic. Let's make it home alive today\nso we can plan our next move.\\! Got it?"
+      ]
+    },
+    "Event014": {
+      "Pages01": [
+        "There is a DVD titled \"The History of Smallpox\".\\!\nIts cover shows a figure resembling Sadako\nstanding weakly at the bottom of a well.",
+        "\\n<Tamao>...Is this the cursed presence of the virus\nitself, the one said to have been eradicated...??\\!\nIt resembles Sadako, but is basically... noise.",
+        "\\n<Keizo>I see.\\.\\. Perhaps, being only a virus, it must merge\nwith a human desire to curse before it can curse.",
+        "\\n<Keizo>Perhaps the virus carries Sadako's presence\nbecause it possessed her."
+      ]
+    },
+    "Event015": {
+      "Pages01": [
+        "There is a DVD titled \"True Accounts of Domestic\nViolence.\"\\! The cover resembles a horror movie.",
+        "It mainly examines domestic violence from \"husband\n→ wife\" and \"father → child\".\\! A woman resembling\nKayako appears on part of the back cover.",
+        "\\n<Tamao>The unresolved anguish of people who, like Kayako,\nwere harmed or killed\\.\\. hundreds of them\nis contained here.",
+        "\\n<Keizo>Kayako, did you become the editor-in-chief\nof this entire field down here?"
+      ]
+    },
+    "Event016": {
+      "Pages01": [
+        "There is a DVD titled \"Journey Through the Natural\nWorld.\"\\! Merely touching it sends landscapes through\nmy heart like a life flashing before my eyes.",
+        "\\n<\\N[2]>It doesn't even require a player.",
+        "\\n<Keizo>Everything here\nwas materialized through spiritual power.\\!\nThough I can't identify whose power it was.",
+        "\\n<\\N[2]>Yet, as far as I know, every landscape\nthat appears is a place now lost\nto development or other causes...??",
+        "\\n<Tamao>...Perhaps it's the unresolved\nregret of the land itself."
+      ]
+    },
+    "Event017": {
+      "Pages01": [
+        "There is a DVD titled \"True Accounts of DV:\nA Rebuttal.\"\\! The cover resembles a horror movie.",
+        "It mainly examines domestic violence\nfrom \"wife → husband\" and \"child → father\".",
+        "\\n<Tamao>!!  \\.\\.Part of the presence\nbelongs to Takeo Saeki (Kayako's husband).",
+        "\\n<Keizo>Toshio's old man...\\!\nYou hold a one-sided grudge to rival your wife's.\nIn one sense, you truly suit each other.",
+        "\\n<Tamao>Takeo, the same malice possessing Kayako\nstill lingers in your spirit.",
+        "\\n<Keizo>...Were you also manipulated through your\nquick temper into murdering your wife?",
+        "\\n<Keizo>Now you shouldn't get any angrier than necessary.\\!\nIf you truly repent, I'll arrange for you to pass on.",
+        "\\n<Keizo>...Very well.",
+        "The soul of the man who seems to be Kayako's husband\nwas apparently drawn into Keizo's mirror.",
+        "Judging from the exchange I heard beside me\n(it sounded like one side of a telephone call),\nit seems that",
+        "he had remained furious all the way from his\ndeath until today. Deep down he understood,\nyet he couldn't regret or reconsider what\nhe'd done, and was inwardly troubled by it.",
+        "\\n<Keizo>People get pushed past their own anger and made\nto hate beyond what they naturally would.\nSurprisingly often.\\! By some mastermind-like malice...",
+        "\\n<Keizo>But because they truly are furious and hateful,\nit's hard to notice or change their minds..."
+      ]
+    },
+    "Event018": {
+      "Pages01": [
+        "There is a DVD titled \"The Water Sources of Home\".\\!\nIts cover shows a figure resembling Sadako\nsitting quietly beside a well.",
+        "\\n<Tamao>...It feels as if a mass of some other will\nis wearing Sadako's face as a mask.",
+        "\\n<Keizo>Has Sadako started renting out\nthe rights to her likeness...?",
+        "Its contents show wells, ponds, hot\nsprings, and other waters once loved by their\ncommunities, gradually being forgotten...",
+        "Some are filled in or destroyed, and the story\nof their disappearance flows into my heart.\\.\\."
+      ]
+    },
+    "Event019": {
+      "Pages01": [
+        "There is a DVD titled \"The End of a Forest\".\\!\nLayer upon layer of forests lost at human hands\nflows into my heart.",
+        "It concludes with these words...",
+        "One member of the most sinful bloodline\nwill someday become our voice.",
+        "Like us, felled without mercy, they will lose the use\nof their limbs, even beyond death.\\! Forever one with us,\nthey shall proclaim our suffering to the world.",
+        "\\n<Keizo>Lose the use of their limbs...\\!\nCould that mean Kayako...?",
+        "\\n<Tamao>Who knows..."
+      ]
+    },
+    "Event020": {
+      "Pages01": [
+        "There is a DVD titled \"Radiant Rural\nLandscapes.\"\\! What flows into my heart is\na vision of beautiful, fertile fields.",
+        "But with every passing era, some fall into\nneglect, while others become homes or factories,\nwhich in turn\\.\\. decay... That is where it ends.",
+        "\\n<Tamao>...It's like a curse of the rice fields."
+      ]
+    },
+    "Event021": {
+      "Pages01": [
+        "There is a DVD titled \"The Feelings of Animals\".\\!\nIt shows the viewpoints and lives of dogs,\ncats, pigeons, crows, and other creatures\nbeing abused by people, flooding into my heart.",
+        "I can actually feel pain throughout\nmy body.\\! It's remarkably effective VR\n(virtual reality), but... given the subject\nmatter, it leaves me feeling awful.",
+        "\\n<Keizo>I'm sorry...\\.\\. With the power we have now,\nwe can't lay you to rest after your anguish\nhas congealed into a giant monster..."
+      ]
+    },
+    "Event022": {
+      "Pages01": [
+        "\\n<Tamao>All the notebooks stuck in here\ncarry Kayako's presence...",
+        "\\n<Keizo>But every one contains someone else's story. Opening\neach one releases the presence of a different person.",
+        "\\n<Keizo>Look. They're packed with deranged\njournals and scribbles that give Kayako's\nnotebook a run for its money.\\! The ones written\nin intelligible words are the mild cases...",
+        "\\n<Keizo>Are these people giving Kayako power,\n\\.\\.or is it something else...?"
+      ]
+    },
+    "Event023": {
+      "Pages01": [
+        "\\n<Keizo>It'd be funny if there were a CD here\nthat Sadako used to listen to for fun.",
+        "\\n<Tamao>It'd be a drop in the ocean.\nNot even enough to make the slightest difference.\\!\nSomething that small wouldn't shake Sadako.",
+        "\\n<Keizo>Probably not...\\!\nBut even a straw is worth grasping at.\nAnything that could strengthen our decisive move.",
+        "There is a notebook with a black cover.\\!\nWhen I pick it up, a voice flows into my mind.",
+        "\\C[7]I've had enough of the logic of society's chosen ones...\\!\nMy logic, our side's logic...\\.\\.\nI'll make every last person in the world understand...",
+        "I put the notebook back without thinking.",
+        "\\n<Keizo>When it comes to the sheer urge to curse,\nplenty of these people rival Sadako or Kayako.\\.\\.\nBe careful."
+      ]
+    },
+    "Event024": {
+      "Pages01": [
+        "\\n<Keizo>We could enter the Room of Curses\nbecause Sadako came to Ao Oni's mansion...",
+        "\\n<Keizo>And the bookcase probably appeared in this room\nbecause Kayako came to Ao Oni's mansion."
+      ]
+    },
+    "Event025": {
+      "Pages01": [
+        "There is a journal titled \"Records\nof School-Crime Victims.\"\\! It meticulously\nrecords bullying incidents, large and small...",
+        "\\n<Keizo>Are you okay?\\! The people who became those\nnotebooks are so consumed by regret that, even\nthrough hallucinations, they tried to kill\nyou by making you suffer what they did.",
+        "\\n<Tamao>They've completely turned into monsters...",
+        "There is a journal titled \"Records of School-Crime\nVictims.\"\\! It meticulously records bullying\nincidents, large and small, but reading it\napparently makes you relive them as hallucinations.",
+        "\\n<Keizo>We'll have to return later if we're\nto lay them to rest. Right now, the three\ngreat monsters are all we can handle..."
+      ]
+    },
+    "Event026": {
+      "Pages01": [
+        "\\n<\\N[2]>Still, can you truly distinguish people's presences\nand souls in such minute detail?",
+        "\\n<Keizo>Yeah. Tamao especially remembers\nthe presence of every human and yokai\nshe encounters, down to the details.",
+        "\\n<Keizo>Even from a personal effect,\nshe can track down the location of its owner's soul.",
+        "\\n<\\N[2]>Like a drug-sniffing dog.",
+        "\\n<Keizo>Heh. That's what I think too!",
+        "\\n<Keizo>That was a compliment♪",
+        "\\n<\\N[2]>(I hadn't meant it as an insult either...)"
+      ]
+    },
+    "Event027": {
+      "Pages01": [
+        "There is an old notebook.\\!\nYet it radiates an unnatural presence.",
+        "\\C[8]iwanttodieiwanttoDieiwanttodieiwanttoDIEDIEDIEiwanttodieiwanttoDi\neiwanttodie\nwanttodieDIEDIEiwanttodieDIEDIEdieiwanttoDIEwanttoDIEwanttoDIEiwa\nnttodieiwantto",
+        "\\C[8]dieiwanttoDIEiwanttodiedieDIEDIEdieiwanttoiwanttoDIEiwanttoDIEiwa\nnttodieiwantto\niwanttodieiwanttodieidiedieiwanttodieDIEDIEiwanttoiwanttodieiwant\ntodieiwantto",
+        "I don't care who it is. I want someone\nto \\C[7]feel this agony firsthand\\C[0] and understand.",
+        "\nAnyone at all..................",
+        "\\n<Tamao>...I can't tell whether this presence\nwants to die or wants to live.\\!\nI can't even tell if it's hostile or pleading.",
+        "\\n<Keizo>I see. Perhaps a \"curse\"\nis the desire to live\nafter it has become twisted.",
+        "\\n<Keizo>Though it's hell\nfor whoever gets cursed.",
+        "\\n<Keizo>Sorry to interrupt your indiscriminate appeal,\nbut take it easy on us.\\!\nThere's only so much those trying to help can do...",
+        "\\n<Keizo>Unfortunately, right now we have our hands full\nrecovering the souls of the three great monsters'\nvictims from the requests we've received..."
+      ]
+    },
+    "Event028": {
+      "Pages01": [
+        "There is a CD whose label and disc\nare both pitch-black.\\! When I pick\nit up, voices come from somewhere.",
+        "\\C[7]Possessing an ordinary human only lets us\ndo petty things, like hiding sewing needles\nin food or poisoning an IV at a hospital. Nothing more.",
+        "\\C[7]Sadako is a god...\\!\nShe gives voice to every curse...",
+        "\\C[7]By joining forces with Sadako, we can exterminate\nthem in return...\\! Every one of them who (socially)\nmurdered me...\\! Those people who excluded me until I died...",
+        "\\n<\\N[2]>Are the bizarre crimes that shock society\nmessages from people such as these...?",
+        "There is a CD whose label and disc are both\npitch-black.\\! When I pick it up, grudges\nfrom people young and old, men and women alike,\nreach me in countless overlapping layers.",
+        "And yet, somehow, the overall feeling...\\!\nalso seems as if they are sending out an SOS.",
+        "\\n<Keizo>If you bastards stand in our way,\nI'll pound some communication into you!\\!\nPrepare yourselves.",
+        "\\n<Tamao>For just a moment, the presence smiled.",
+        "\\n<Tamao>Don't get your hopes up.\\! You'll only realize\nyou were happier while cursing others..."
+      ]
+    }
+  },
+  "Map116": {
+    "Event001": {
+      "Pages01": [
+        "Set the protagonist's name to\n\\C[2]ＲＩＮＧＲＵＤＧＥ\\C[0]\nto play in Invincible Mode.\nYou can also try \\C[2]ＦＵＨＫＹＵ\\C[0]...",
+        "　　　　　　　　     Thank you for playing!!",
+        "       While invincible, you can collect all of the points\n       that produce this sound.\n                (This time: \\V[101]/15 locations)",
+        "      Many checkpoints are places that would normally cause\n      a Game Over when examined.",
+        "              If you collect them all, there will be\n              a small bonus image during the ending.\\!\n              Give it a try if you'd like."
+      ]
+    }
+  },
+  "Map117": {
+    "Event002": {
+      "Pages01": [
+        "\nObtained the Green Key.\\!\nIts tag reads \"Front Door\".",
+        "\\n<\\N[2]>I remembered the unease I felt shortly\nbefore finding the \"Front Door Key\" needed\nto escape the mansion last time, so I went\nback a short way to investigate, but...",
+        "\\n<\\N[2]>I never expected to find it this quickly.\\! (Though\nthe bow of the key looks slightly different...)",
+        "\\n<Keizo>The sooner, the better. Keys must really like you.",
+        "\\n<Tamao>I sense a strange power, but will\nit really open\\.\\. the front door?",
+        "\\n<Keizo>The more possibilities we have, the better."
+      ]
+    }
+  },
+  "CommonEvents001": [
+    "\\n<\\I[\\V[86]] \\C[24]#4>................................",
+    "Afterward, it is said that restoring #4 cost\na sum rivaling the national budget...",
+    "\\n<\\I[\\V[86]] \\C[24]#4>Even I'm being attacked!?"
+  ],
+  "CommonEvents003": [
+    "I ran for my life\nand somehow made it out of the mansion.",
+    "Considering Kayako's habits, perhaps \\N[2]\nwas taken through the \\C[1]linked tatami rooms..."
+  ],
+  "CommonEvents004": [
+    "\\n<\\N[2]>Light the candle",
+    "\\n<\\N[2]>Light the fireplace",
+    "\\n<\\N[2]>!",
+    "\\n<\\N[2]>It looks like the oil has run out...",
+    "\\n<\\N[2]>It won't light..."
+  ],
+  "CommonEvents005": [
+    "\\n<\\N[2]>Fill the lighter with lighter fluid"
+  ],
+  "CommonEvents006": [
+    "\\n<\\N[2]>Apply detergent to the handkerchief"
+  ],
+  "CommonEvents008": [
+    "\\n<\\N[2]>Wiped the keys with the handkerchief"
+  ],
+  "CommonEvents010": [
+    "\\n<\\N[2]>Obtained a bookmark"
+  ],
+  "CommonEvents013": [
+    "\n                \\{Ao Oni x Sadako x Kayako\\}\n\n\n\n\n\n\nGraphic creation: IXILL LLC\n                  http://www.ixill.net/\n\n Graphic editing: Fuukyu\n\n\n\n\n      New voices: Sound Effect Lab\n                  http://soundeffect-lab.info/\n\n                  Sound Dictionary\n                  http://sounddictionary.info/\n\n\n\n          Script: Kannazuki Sasuke\n                  http://www.moonwhistle.org/\n\n\n        Scenario: Fuukyu\n\n     Supervision: \"Sadako vs Kayako\" Production Committee"
+  ],
+  "CommonEvents015": [
+    "\\n<\\N[2]>Obtained a doorknob",
+    "\\n<\\N[2]>I can't turn the screw with this screwdriver..."
+  ],
+  "CommonEvents018": [
+    "\\n<\\N[2]>It's too dark to see..."
+  ],
+  "CommonEvents020": [
+    "\\n<\\N[2]>Combine it with the metal rod"
+  ],
+  "CommonEvents021": [
+    "\\n<\\N[2]>Combine it with the disc"
+  ],
+  "CommonEvents022": [
+    "\\n<\\N[2]>Obtained the hidden-door key"
+  ],
+  "CommonEvents023": [
+    "\\n<\\N[2]>Switch screwdriver bits"
+  ],
+  "CommonEvents027": [
+    "\\n<\\N[2]>Soak the red key in vinegar",
+    "\\n<\\N[2]>The rust came off the key",
+    "\\n<\\N[2]>Obtained the lattice-door key"
+  ],
+  "CommonEvents028": [
+    "\\n<\\N[2]>Inserted the blue stone into the doll's eye",
+    "\\n<\\N[2]>Insert the blue stone into the doll's eye"
+  ],
+  "CommonEvents029": [
+    "\\n<\\N[2]>Inserted the red stone into the doll's eye"
+  ],
+  "CommonEvents030": [
+    "\\n<\\N[2]>Obtained the doll's head"
+  ],
+  "CommonEvents035": [
+    "\\n<\\N[2]>Obtained the study key",
+    "\\n<\\N[2]>Something seems to have activated at the altar."
+  ],
+  "CommonEvents050": [
+    "\\>          New players should choose Beginner Mode.\n\\>          Veterans should choose Experienced Mode.",
+    "\\>     In this playthrough, the menu's Options screen\n\\>     lets you toggle various features."
+  ],
+  "CommonEvents062": [
+    "\\n<\\N[2]>The size of the hole in this scrap of paper\nresembles the blue circle that appeared\non the pedestal. That seems significant..."
+  ],
+  "CommonEvents063": [
+    "\\n<\\N[2]>\"There are moon, star, and sun talismans,\neach affecting a different person.\nIf that person wears the appropriate talisman,\nit should protect them from some calamity.\"",
+    "\\n<\\N[2]>...It seems these talismans possess\na power beyond science...\\!\nSince science cannot even explain these monsters,\nI will place my faith in the talismans."
+  ],
+  "CommonEvents085": [
+    "Clear Time\n\\V[45]:\\V[46]:\\V[47]",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ｎｏｐｒｏｐｓ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＳＡＳＵＫＥ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＤＡＶＩＤ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ｎｏｐｒｏｐｓ\\C[0]...\nOr use \\C[2]ＳＡＳＵＫＥ\\C[0]...\nOr \\C[2]ＤＡＶＩＤ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＦＡＳＴＧＯＤ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＨＩＲＯＳＩ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＴＩＭＥＲ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＧＯＤＭＯＤＥ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＣＯＭＩＣＡＬ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＢＬＯＣＫＭＡＮ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＦＡＳＴ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＪＭＵ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＨＡＣＫＡＤＯＬＬ\\C[0]...",
+    "\\n<\\N[2]>If you name the protagonist \\C[2]ＳＡＤＡＫＡＹＡ\\C[0]...",
+    "\\n<\\N[2]>The Moon Talisman's wardrobe-escape effect is\ndoubled simply by carrying it,\nand five times stronger if Mika carries it\nwhile traveling with you.",
+    "\\n<\\N[2]>................................................"
+  ],
+  "CommonEvents087": [
+    "\\n<\\N[2]>Reread the planner",
+    "\\n<\\N[2]>\"After traveling where no path existed, our family\nfinally arrived before God.\"",
+    "\\n<\\N[2]>\"Had God been standing beside us,\nwe would have found the path to Him at once...\"",
+    "\\n<\\N[2]>\"Even so, we have no choice\nbut to cling to God...\"",
+    "\\n<\\N[2]>If God is already beside them,\nthere should be no need to make the journey.\\!\nCould this be a clue to some mechanism...?",
+    "\\n<\\N[2]>\"Through trial and error, two exits may open.\"",
+    "\\n<\\N[2]>\"One lies somewhere that permits a quick escape...\"",
+    "\\n<\\N[2]>\"The other is said to lie in a den of monsters.\"",
+    "\\n<\\N[2]>\"Unless one discovers the monsters' true nature\nand restores hope,\nthey will only go around in circles...\"",
+    "\\n<\\N[2]>\"If I still have the strength,\nand the monsters happen to leave,\nI would like to try that other exit...\"",
+    "\\n<\\N[2]>\"A house is a person.\"",
+    "\\n<\\N[2]>\"Something important is not where it belongs.\"",
+    "\\n<\\N[2]>\"No, I no longer even know what is important.\"",
+    "\\n<\\N[2]>\"Before I knew it, I had turned myself into a maze.\"",
+    "\\n<\\N[2]>\"Eventually, even monsters came to dwell within.\"",
+    "\\n<\\N[2]>\"Or did my fear and confusion become monsters?\"",
+    "\\n<\\N[2]>\"I do not know...\"",
+    "\\n<\\N[2]>\"The house is me...\"",
+    "\\n<\\N[2]>\"I need someone else's hope (help)...\"",
+    "\\n<\\N[2]>\"A tool (thing), when needed,\n becomes a tool (hope).\"",
+    "\\n<\\N[2]>\"The same is true of a person (thing)...\""
+  ],
+  "CommonEvents088": [
+    "\\n<\\N[2]>Combine the washer with the old metal rod",
+    "\\n<\\N[2]>In the spot where the washer joined the altar,\nthis metal rod fit perfectly.\\!\nIt seems I have made another key...",
+    "\\n<Takeshi>The items we found in the mansion\ncombined inside the washer!? \\!\nInto a green jewel...",
+    "\\n<\\N[2]>I never imagined seeing such a phenomenon...",
+    "\\n<Mika>It's beautiful...\\.\\.\\.\nIsn't that the same as\nthe charms we're carrying?",
+    "\\n<Takuro>It even has a key.\\.\\. Where do we use it?",
+    "\\n<\\N[2]>Speaking of which...\\.\\.\nThere should be one door in this mansion\nthat we still haven't opened.",
+    "\\n<Takeshi>But couldn't we leave through the door we opened?\\!\nThe one where we placed the three blue pieces...",
+    "\\n<\\N[2]>We tried leaving through the well earlier,\nbut a monster stopped us.\nIf we have a choice...",
+    "\\n<\\N[2]>Maybe we should gamble on trying this key,\nwhich might be a fourth talisman. What do you think?",
+    "\\n<\\N[2]>With everyone's agreement, I gripped the green key.",
+    "\\n<Mika>Only the photo attached to the IC card is left.\\!\nI wonder if that was the only real object...?",
+    "\\n<\\N[2]>I put the photo in my pocket."
+  ],
+  "CommonEvents096": [
+    "\\n<Tamao>It's Keizo's fault...",
+    "\\n<Keizo>...This happened because I granted your selfish wish.\nIt can't be helped.\\!\nWell, complain all you like.\\.\\. It proves you're alive.",
+    "Despite his words, Mr. Keizo\nseemed to offer a little comfort, as if to say,\n\"I'm glad you're alive.\"",
+    "\\n<Tamao>It's your fault, Keizo...!\\!\n...Sniff."
+  ],
+  "CommonEvents101": [
+    "\\^",
+    "On this day, a mother and son named Saeki visited my home.\nThey said they had recently lost their home.",
+    "Since I had plenty of space, I let them use\nthe upstairs room with two beds until they found a new home.",
+    "Unfortunately, the malice they brought with them\nseems incompatible with the malice dwelling in my home.",
+    "It seems we both know the pain of having our freedom bound\nby our own malice and the malice that follows us.",
+    "A woman named Yamamura came to visit.\\!\nShe too was troubled by her malice, now a vengeful spirit,\nand the immense malice that had absorbed it.",
+    "She learned of me, a kindred spirit, and came to visit.\\!\nI have had many visitors lately.",
+    "Neither Yamamura nor I can face the malice directly.\\!\nWhile living visitors are being pursued by it,\nall we can do is distract it",
+    "or make arrows and other symbols appear on the floor.\\!\nBut with our present strength,\nonly those with some spiritual sight can see them.",
+    "Sometimes we have no choice but to guide them\nthrough danger, but we will do all we can.",
+    "When everything goes completely dark,\ncould we make \\C[1]where a fingertip or arrow touches glow\\C[0]\nsomehow?",
+    "\\n<\\N[2]>Could the moments when Ao Oni did not chase\nme directly have been thanks to\nthe author of these writings...?",
+    "\"The power to solve\" leads to understanding oneself.\\!\nThough the malice never reveals it,\nsometimes it seems to be waiting for that power.",
+    "Whether malicious or benevolent, perhaps the desire for it,\nconscious or unconscious, is the same.",
+    "As for the malice our guests brought with them,\nwhat kind of \"power to solve\" is it waiting for?\nHas that power manifested somewhere in my home?",
+    "The dead are skilled at manipulating others.\\!\nBut for some reason, it seems the living\nare the ones skilled in \"the power to solve\".",
+    "I have given it much thought,\nand perhaps the living have more opportunities\nto change their thinking at its very roots.",
+    "I would like to hear a dissenting view.\\!\nBut the realm of the dead is full of embodiments of regret,\nand it is rare to meet anyone willing to engage..."
+  ],
+  "CommonEvents102": [
+    "The latest entries\nare arranged chronologically.",
+    "Driven from our former home, we found another malice\nliving in the mansion we chose as our new home.",
+    "Looking at it reminds me of the man who killed me (my ex).\nI must drive it out and claim this place for myself.",
+    "I've tried to dispose of it several times, but it is formidable.\nAfter being swallowed repeatedly, Toshio and I seem to have\ngained its power and memories, yet still cannot defeat it.",
+    "I've never faced anything like it...",
+    "My home was smashed apart like rubbish,\nand today even the rubble was cleared, leaving empty land.\\!\n\\C[7]That man will pay...",
+    "Today, a boy named \\N[2] appeared at the mansion.\n(I learned his name from the mansion's malicious memories.)\\!\nHe somehow reminds me of Kobayashi.",
+    "When this boy grows up,\nwill he fail to notice someone's feelings, as Kobayashi did,\nor reject them like a cockroach once he does notice,\\!\nand become someone who tramples another's feelings?",
+    "He surely will. I cannot forgive that.",
+    "It must be true. Unforgivable. It must be true.\nUnforgivable. Unforgivable. It must be true it must be true.\nUnforgivable. Unforgivable. Unforgivable. It must be true.\n\\C[8]Unforgivable. Unforgivable. Unforgivable. Unforgivable.",
+    "\\C[8]Unforgivable. Unforgivable. Unforgivable. \\C[7]UNFORGIVABLE\nUNFORGIVABLE UNFORGIVABLE UNFORGIVABLE UNFORGIVABLE\\|\\^",
+    "I must nip the bud of such a terrible person.\\!\nHe even has the cuteness Kobayashi had in middle-school photos,\nand I cannot forgive that either. ",
+    "Later I will put him in the same place as Kobayashi.",
+    "\\n<\\N[2]>................................",
+    "\\n<Tamao>That is a truly magnificent false accusation.",
+    "\\n<Keizo>Heh.\\.\\. Tamao, she's in a different league, huh?",
+    "\\n<Tamao>................................",
+    "\\n<Keizo>Her victim complex became so twisted\nthat she could think of nothing without resentment.",
+    "\\n<Keizo>She rejects every appeal to reason or conscience.\\!\nThat is what a\\.\\. monster is...",
+    "\\n<\\N[2]>................................\\!\nI am insensitive to other people's feelings.",
+    "\\n<\\N[2]>Even though my friends were killed by Ao Oni,\napart from the grief I feel for them,\nI also feel academic curiosity toward Ao Oni.",
+    "\\n<\\N[2]>That is the kind of person I am...\\!\nSo I will take these words, which may be her warning,\ndeeply to heart.",
+    "\\n<Keizo>There you have it, Kayako? \\.\\.Good for you.\\! In a way,\nhe's listening to your grievances in good\nfaith.\\! Maybe you should wait before killing him?",
+    "\\n<Tamao>(Sometimes insensitivity can look sincere...)",
+    "...I wanted to hear kind words from Kobayashi.\\!\nI wanted to...!\\!\nAnd then this boy...\\!",
+    "He flaunts what I wanted,\\.\\. what I could never have,\nso rudely...!!\\!\nHe'll surely forget such pretty words\\.\\. later...!!",
+    "Aaaaaaaaaah...\\!\nAAAAAAARGH...!!",
+    "\\C[8]AAAAAAARGHAAAAAAAAAAAAAA\n\\C[8]AAARGHAAAAAAARGHAAAAAAA\n\\C[8]AAAAAARGHAAAAGHAAAAAAAA\n\\C[8]AAAAAAAARGHAAAAARGHAAAA",
+    "\\C[7]AAAAARGHAAAAAAAAAAAAAAAA\n\\C[7]AAARGHAAAAAAAARGHAAAAAA\n\\C[7]AAAAAARGHAAAAAAAAAAAAAAA\n\\C[7]AAAAAAAARGHAAAAGHAAAAAA",
+    "\\n<Tamao>Despite all those bitter words,\nit's obvious from her presence that she's panicking.\nWhat's with this old lady...?",
+    "\\n<\\N[2]>More has been added...!?",
+    "\\n<Keizo>Didn't I tell you?\\.\\.\nThis is like Kayako's body.\\!\nIt's alive...",
+    "\\n<Tamao>Ugh, I hate this.\\.\\. I don't want to become\na grown woman with a maiden complex.",
+    "\\n<Keizo>Heh.\\.\\. Don't brag when something else in you is twisted.",
+    "\\n<Keizo>After we went to all the trouble of saving you,\nwe won't help next time Kayako attacks, you know?",
+    "\\n<Keizo>Heh. Kayako?\\.\\.\nIf you've taken a liking to \\N[2],\nwhy not wait a dozen years and remarry Hiroshi?",
+    "\\n<Tamao>Then kill him instead of divorcing him?  \\.\\.Instantly.",
+    "\\n<\\N[2]>(Where are you two\ntrying to take this conversation...?)",
+    "The two mediums who had been snooping around us\nbarged into our new home.",
+    "First is Tamao, who resembles ****, my old bully.\\!\nThough blind and surely dependent on many people's help,\nshe instead insults everyone.\\.\\. Exactly the type I hate most.",
+    "But when I lured her into the bathroom\nand tried to kill her, Sadako stole Tamao from me.",
+    "\\n<Keizo>Kayako...\\.\\. Tamao isn't honest either.\n\\.\\.Just like you.",
+    "\\n<Keizo>You sure are talkative in that notebook, Kayako.\\.\\.\nWant to chat with us through it?",
+    "While Sadako was distracted fighting Ao Oni, Keizo...\\!\nFor some reason, the medium tried to treat me.",
+    "My body really did improve.\\!\nToshio and Mā did too.",
+    "But that wasn't all.\\!\nKobayashi's image faded from within me.\\!\nI can now feel only a faint affection for him.",
+    "Despite that, I feel calm.\\!\nI cannot even bring myself to resent Keizo for it.\\!\nWhat is that man plotting...?",
+    "\\n<Keizo>Heh,\\.\\. while treating your injuries, I used\na spell to detoxify cursed love and ease\ninflammation. It seems to have worked.",
+    "\\n<Keizo>Putting some distance between you and your first love\ncan be surprisingly freeing, you know?  \\.\\.Kayako...",
+    "\\n<Tamao>Kayako seems confused after suddenly losing so much\nof her motive to curse us.\\! We might have a chance.",
+    "\\n<\\N[2]>I never thought treatment could be a deterrent...",
+    "\\n<Keizo>Heh.\\.\\. Glad it turned out to be the strongest attack."
+  ],
+  "CommonEvents103": [
+    "⑤: If a character is not on the list\n   and can be read as a number, use that value.",
+    "④: Trust your intuition.",
+    "③: The position value.",
+    "②: Change the infected section to the desired character,\n   then give the value of the repaired section.",
+    "   If the character to repair is not on the list,\n   convert the character as it was before repair.",
+    "①: Give the year the Ring Virus was born.",
+    "\\n<Keizo>There was a theory that Sadako's curse was\na virus.\\! Then the virus was born the year Sadako\nwas thrown into the well and supposedly died...",
+    "\\n<Keizo>Coincidentally, that was also \\C[1]Kayako's birth year\\C[0].\nWhat year was it...?\\!\nWhat kind of \"cursed connection\" is that...?"
+  ],
+  "CommonEvents105": [
+    "\\n<Keizo>Don't underestimate me!?"
+  ],
+  "CommonEvents115": [
+    "\\n<Tamao>The exit is...\\evX2\\evCm\\evY2",
+    "\\n<Tamao>Ao Oni is...\\evX2\\evCm\\evY2"
+  ],
+  "Locator": {
+    "Steps": "steps",
+    "And": ",",
+    "Here": "Right here!",
+    "NotHere": "Not here."
+  },
+  "Menu": {
+    "Options": {
+      "Invincible": "Invincible",
+      "ShowTimer": "Show Timer",
+      "DoubleSpeed": "Double Speed",
+      "RemoveHeadMosaic": "Remove Head Censor",
+      "ClassicFaces": "Classic Faces",
+      "Fuwatty": "Fuwatty",
+      "Language": "Language",
+      "LanguageEnglish": "English",
+      "LanguageJapanese": "Japanese"
+    },
+    "Stats": {
+      "PlayTime": "Play Time",
+      "Steps": "Steps",
+      "EscapeStreak": "Escape Streak",
+      "Now": "Now",
+      "Best": "Best",
+      "TimesSuffix": "x"
+    },
+    "Missions": {
+      "200": {
+        "Line1": "Get TV & VCR",
+        "Line2": "in kitchen"
+      },
+      "220": {
+        "Line1": "Take the VCR",
+        "Line2": "to the cell"
+      },
+      "300": {
+        "Line1": "Watch the TV",
+        "Line2": "and wait"
+      },
+      "310": {
+        "Line1": "Lure monster"
+      },
+      "380": {
+        "Line1": "Go to the",
+        "Line2": "2F bedroom"
+      },
+      "420": {
+        "Line1": "Chase Toshio",
+        "Line2": "upstairs"
+      },
+      "440": {
+        "Line1": "Find Tamao:",
+        "Line2": "Kayako 2F"
+      },
+      "450": {
+        "Line2": "Kayako 1F"
+      },
+      "500": {
+        "Line2": "Ao Oni house"
+      },
+      "520": {
+        "Line2": "bathroom...?"
+      },
+      "540": {
+        "Line1": "Answer the",
+        "Line2": "mansion phone"
+      },
+      "600": {
+        "Line1": "Find Hiroshi:",
+        "Line2": "Kayako's...?"
+      },
+      "710": {
+        "Line1": "Escape via",
+        "Line2": "entrance...?"
+      },
+      "720": {
+        "Line1": "Something on",
+        "Line2": "Kayako 2F...?"
+      },
+      "730": {
+        "Line1": "Go through",
+        "Line2": "the attic"
+      },
+      "740": {
+        "Line1": "Search left",
+        "Line2": "bookshelf"
+      },
+      "750": {
+        "Line1": "Search right"
+      },
+      "760": {
+        "Line1": "Get to exit"
+      },
+      "000": {
+        "Line1": "Head to the",
+        "Line2": "entrance"
+      },
+      "Error": "Error",
+      "Title": "Mission:"
+    }
+  },
+  "Items": [
+    null,
+    {
+      "Name": "Library Key",
+      "Description": "Key to the first-floor library."
+    },
+    {
+      "Name": "Bedroom Key",
+      "Description": "Key to the third-floor bedroom."
+    },
+    {
+      "Name": "Children's Room Key",
+      "Description": "Key to the second-floor children's room."
+    },
+    {
+      "Name": "Phillips Screwdriver",
+      "Description": "Found in the bathroom."
+    },
+    {
+      "Name": "Basement Key",
+      "Description": "Key to the door leading from the first floor to the basement."
+    },
+    {
+      "Name": "Plate Shard",
+      "Description": "A shard of a broken plate."
+    },
+    {
+      "Name": "Doorknob",
+      "Description": "Found in the attic."
+    },
+    {
+      "Name": "Lighter Fluid",
+      "Description": "A can of lighter fluid."
+    },
+    {
+      "Name": "Detergent",
+      "Description": "Liquid detergent."
+    },
+    {
+      "Name": "Handkerchief",
+      "Description": "It appears to belong to Takeshi."
+    },
+    {
+      "Name": "Handkerchief",
+      "Description": "Soaked with detergent."
+    },
+    {
+      "Name": "Lighter",
+      "Description": "An oil lighter."
+    },
+    {
+      "Name": "Phillips Screwdriver Bit",
+      "Description": "A Phillips screwdriver bit."
+    },
+    {
+      "Name": "Flathead Screwdriver Bit",
+      "Description": "A flathead screwdriver bit."
+    },
+    {
+      "Name": "Flathead Screwdriver",
+      "Description": "A flathead screwdriver."
+    },
+    {
+      "Name": "Dungeon Key",
+      "Description": "Key to the underground dungeon."
+    },
+    {
+      "Name": "Annex Key",
+      "Description": "Key to the door leading from the basement to the annex."
+    },
+    {
+      "Name": "Attic Key",
+      "Description": "Key to the third-floor attic."
+    },
+    {
+      "Name": "Front Door Key",
+      "Description": "Key to the front door."
+    },
+    {
+      "Name": "Basement Key",
+      "Description": "Key to the annex basement."
+    },
+    {
+      "Name": "Picture Book",
+      "Description": "Found in the annex basement."
+    },
+    {
+      "Name": "Bookmark",
+      "Description": "A bookmark found inside the picture book."
+    },
+    {
+      "Name": "Vinegar",
+      "Description": "Cooking vinegar."
+    },
+    {
+      "Name": "Disc",
+      "Description": "Found in the annex basement."
+    },
+    {
+      "Name": "Metal Rod",
+      "Description": "Found in the annex basement."
+    },
+    {
+      "Name": "Red Key",
+      "Description": "A rusty key that has turned red."
+    },
+    {
+      "Name": "Lattice Door Key",
+      "Description": "Key to the lattice door in the annex basement."
+    },
+    {
+      "Name": "Doll",
+      "Description": "A red doll with one eye."
+    },
+    {
+      "Name": "Doll's Head",
+      "Description": "Blue and red stones are embedded in it."
+    },
+    {
+      "Name": "Red Stone",
+      "Description": "A red stone."
+    },
+    {
+      "Name": "Blue Stone",
+      "Description": "A blue stone."
+    },
+    {
+      "Name": "Light Bulb",
+      "Description": "A light bulb."
+    },
+    {
+      "Name": "Hidden Door Key",
+      "Description": "Key to the hidden door in the annex basement."
+    },
+    {
+      "Name": "Back Door Key",
+      "Description": "Key to the annex's back door."
+    },
+    {
+      "Name": "Study Key",
+      "Description": "Key to the second-floor study."
+    },
+    {
+      "Name": "Basement Key",
+      "Description": "A basement key."
+    },
+    {
+      "Name": "Rod",
+      "Description": "A long rod with an uneven, key-shaped tip."
+    },
+    {
+      "Name": "Die",
+      "Description": "An ordinary die."
+    },
+    {
+      "Name": "Rope Ladder",
+      "Description": "A rope ladder."
+    },
+    {
+      "Name": "Blue Piece 1",
+      "Description": "A blue piece."
+    },
+    {
+      "Name": "Blue Piece 2",
+      "Description": "A blue piece."
+    },
+    {
+      "Name": "Blue Piece 3",
+      "Description": "A blue piece."
+    },
+    {
+      "Name": "Moon Talisman",
+      "Description": "It seems able to protect Mika from the monster."
+    },
+    {
+      "Name": "Star Talisman",
+      "Description": "It seems able to protect Takeshi from the monster."
+    },
+    {
+      "Name": "Sun Talisman",
+      "Description": "It seems able to protect Takuro from the monster."
+    },
+    {
+      "Name": "Scrap of Paper",
+      "Description": "A scrap of paper with holes in several places."
+    },
+    {
+      "Name": "Book of Talismans",
+      "Description": "A book about talismans."
+    },
+    {
+      "Name": "Coded Note",
+      "Description": "A coded note found in the diary room.\nThe back reads, \"Wish upon a star... then tally it up~\""
+    },
+    {
+      "Name": "Mysterious Passage Key",
+      "Description": "A key found in the bathtub room."
+    },
+    {
+      "Name": "Green Key",
+      "Description": "A talisman-like object with a key attached.\nIt gives off a green glow."
+    },
+    {
+      "Name": "Washer",
+      "Description": "It closely resembles the washers used in the talismans.\nTiny letters on the bottom read: \"Vessel of Hope\"."
+    },
+    {
+      "Name": "IC Card",
+      "Description": "An IC card with a photo taken in front of the mansion.\nIt shows two children and two adults, likely their parents."
+    },
+    {
+      "Name": "Blue Planner",
+      "Description": "Brief notes on various topics are jotted inside."
+    },
+    {
+      "Name": "Old Metal Rod",
+      "Description": "A very old, weathered metal rod."
+    },
+    {
+      "Name": "Photograph",
+      "Description": "The photo that was attached to the IC card."
+    },
+    {
+      "Name": "Blue Notebook",
+      "Description": "Miscellaneous notes are written inside."
+    },
+    {
+      "Name": "Kayako's Notebook",
+      "Description": "Mostly observations about a man named Kobayashi."
+    },
+    {
+      "Name": "Note",
+      "Description": "A hastily written clue is on the back."
+    },
+    {
+      "Name": "Cursed Video",
+      "Description": "Watching it is said to kill you a few days later."
+    },
+    {
+      "Name": "VCR Set",
+      "Description": "A VCR brought by Keizo.\nIt includes a videotape for test playback."
+    },
+    {
+      "Name": "Sadakaya Notebook",
+      "Description": "Contains both Sadako's and Kayako's thoughts.\nIt looks similar to Kayako's notebook."
+    },
+    {
+      "Name": "Green Key",
+      "Description": "Found in the mysterious room. It gives off a green glow."
+    },
+	null,
+	null,
+	null,
+	{
+      "Name": "Teleport",
+      "Description": ""
+	}
+  ],
+  "Actors": [
+    null,
+    { "Name": "Invisible" },
+    { "Name": "Hiroshi" },
+    { "Name": "Hiroshi" },
+    { "Name": "Mika" },
+    { "Name": "Takuro" },
+    { "Name": "Takuro" },
+    { "Name": "Takeshi" },
+    { "Name": "#4" },
+    { "Name": "Keizo" },
+    { "Name": "Tamao" },
+    { "Name": "Sadako" },
+    { "Name": "Kayako" },
+    { "Name": "Toshio" }
+  ],
+  "Classes": [
+    null,
+    { "Name": "Student" },
+    { "Name": "Hackadoll" },
+    { "Name": "Ao Oni" },
+    { "Name": "Medium" },
+    { "Name": "" },
+    { "Name": "Wraith" },
+    { "Name": "Wraith" }
+  ],
+  "Terms": {
+    "Basic": [
+      "Level",
+      "Lv",
+      "HP",
+      "HP",
+      "MP",
+      "MP",
+      "TP",
+      "TP",
+      "Experience",
+      "EXP"
+    ],
+    "Commands": [
+      "Fight",
+      "Escape",
+      "Attack",
+      "Guard",
+      "Item",
+      "Skill",
+      "Equip",
+      "Status",
+      "Formation",
+      "Save",
+      "Game End",
+      "Options",
+      "Weapon",
+      "Armor",
+      "Key Items",
+      "Equip",
+      "Optimize",
+      "Clear",
+      "New Game",
+      "Continue",
+      null,
+      "To Title",
+      "Cancel",
+      null,
+      "Buy",
+      "Sell"
+    ],
+    "Params": [
+      "Max HP",
+      "Max MP",
+      "Attack",
+      "Defense",
+      "Magic Attack",
+      "Magic Defense",
+      "Agility",
+      "Luck",
+      "Hit Rate",
+      "Evasion"
+    ],
+    "Messages": {
+      "actionFailure": "There was no effect on %1!",
+      "actorDamage": "%1 took %2 damage!",
+      "actorDrain": "%1 was drained of %2 %3!",
+      "actorGain": "%1 gained %2 %3!",
+      "actorLoss": "%1 lost %2 %3!",
+      "actorNoDamage": "%1 took no damage!",
+      "actorNoHit": "Miss! %1 took no damage!",
+      "actorRecovery": "%1 recovered %2 %3!",
+      "alwaysDash": "Always Dash",
+      "bgmVolume": "BGM Volume",
+      "bgsVolume": "BGS Volume",
+      "buffAdd": "%1's %2 went up!",
+      "buffRemove": "%1's %2 returned to normal!",
+      "commandRemember": "Command Remember",
+      "counterAttack": "%1 counterattacked!",
+      "criticalToActor": "A painful blow!!",
+      "criticalToEnemy": "An excellent hit!!",
+      "debuffAdd": "%1's %2 went down!",
+      "defeat": "%1 was defeated.",
+      "emerge": "%1 emerged!",
+      "enemyDamage": "%1 took %2 damage!",
+      "enemyDrain": "%1 was drained of %2 %3!",
+      "enemyGain": "%1 gained %2 %3!",
+      "enemyLoss": "%1 lost %2 %3!",
+      "enemyNoDamage": "%1 took no damage!",
+      "enemyNoHit": "Miss! %1 took no damage!",
+      "enemyRecovery": "%1 recovered %2 %3!",
+      "escapeFailure": "However, it was unable to escape!",
+      "escapeStart": "%1 started to escape!",
+      "evasion": "%1 evaded the attack!",
+      "expNext": "To Next %1",
+      "expTotal": "Current %1",
+      "file": "File",
+      "levelUp": "%1 is now %2 %3!",
+      "loadMessage": "Load which file?",
+      "magicEvasion": "%1 nullified the magic!",
+      "magicReflection": "%1 reflected the magic!",
+      "meVolume": "ME Volume",
+      "obtainExp": "%1 %2 received!",
+      "obtainGold": "%1\\G found!",
+      "obtainItem": "%1 found!",
+      "obtainSkill": "%1 learned!",
+      "partyName": "%1's Party",
+      "possession": "Possession",
+      "preemptive": "%1 got the upper hand!",
+      "saveMessage": "Save to which file?",
+      "seVolume": "SE Volume",
+      "substitute": "%1 protected %2!",
+      "surprise": "%1 was surprised!",
+      "useItem": "%1 uses %2!",
+      "victory": "%1 was victorious!"
+    },
+    "CurrencyUnit": "Yen"
+  }
+}
