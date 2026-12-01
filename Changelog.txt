@@ -1,0 +1,42 @@
+New:
+ - Upgraded RPG Maker MV from v1.3.4 to v1.6.3.
+ - The game is no longer locked to 60 fps on higher hz displays.
+ - Added English, Korean, Simplified Chinese, and Traditional Chinese translations.
+ - Added the English version cheat codes.
+ - Added more pointless interactions.
+ - Restored some scrapped content.
+ - Added back a secret mode.
+
+Change:
+ - The character's name can now have a maximum of 10 characters like in the original version.
+ - Removed a lot of invisible blockades that could be exploited in chase.
+ - Adjusted some Ao Oni positions when backtracking that were too far away from the player.
+ - Made adjustments to some events and other minor artistic changes.
+ - Random chases no longer trigger only once per room. The chase can fairly happen at any point inside a room.
+ - Some upscaled assets were replaced with better quality ones.
+
+Fix:
+ - Fixed some improper spacing in dialogues.
+ - Ao Oni will no longer trigger the "Eat Mika" event when entering the Mika room with her in your party.
+ - The chase music stops after "Eat Mika" event is triggered, instead of stopping the background sounds.
+ - Patched Kinoshita's transformation not playing every frame.
+ - Updated plugins to their latest versions and fixed some minor script bugs.
+ - The door sound no longer plays when Ao Oni exits the Altar room.
+ - Fixed a lot of instances where sprites would wrongly appear on top of other sprites.
+ - Patched some events you should be able to interact with while being chased.
+ - Fixed two instances where you would instantly die if you backtracked in the newer rooms.
+ - Ao Oni no longer briefly disappears from existence after walking certain stairs.
+ - Fixed some sprites popping in when interacted for the first time.
+ - Patched the buggy bathtubs.
+ - In the Annex basement's double chase, the door will no longer be heard opening 3 times.
+ - You can no longer see Ao Oni before it enters the Annex basement's new room.
+ - Restored missing sounds for some events.
+ - Giant Oni's animation no longer breaks the game.
+ - Scrap of Paper no longer lits dark rooms after use.
+ - Patched the broken random chase system.
+ - Patched Takuro's falling animation not playing properly.
+ - The blue stone's pickup animation plays now.
+ - Ao Oni no longer walks over holes.
+ - Ao Oni no longer gets stuck on certain tiles.
+ - Fixed Tatami room's door sprites.
+ - Other minor details.
